@@ -191,4 +191,3 @@
 | 2026-11-15 | **Dynamics of Collective Diversity in Human-AI Co-Creation for Creative Tasks** | Sketch-based & Creative HCI Tools | 1.00 | human-AI co-creation | [@2611.33192](http://arxiv.org/abs/2611.33192) | null |
 | 2026-11-14 | **Spectral Steering: Local Inverse Geometry for Frozen Diffusion Generators** | Character Motion Synthesis & Animation | 1.00 | motion generation, character motion | [@2611.19572](http://arxiv.org/abs/2611.19572) | null |
 | 2026-11-14 | **ImpedanceMimic: Learned Impedance as Action Space for Force-Accurate Motion Imitation** | Character Motion Synthesis & Animation | 0.33 | physics-based motion | [@2611.19153](http://arxiv.org/abs/2611.19153) | null |
-| 2026-11-13 | **DesignSpecs: A DESIGN.md Dataset of Visual Design Specifications for AI Agents** | Sketch-based & Creative HCI Tools | 0.33 | design tool | [@2611.17713](http://arxiv.org/abs/2611.17713) | null |
