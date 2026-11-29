@@ -189,5 +189,3 @@
 | 2026-11-16 | **Shaping AI's Beliefs Before It Generates: Human Sense of Agency in Creative AI** | Sketch-based & Creative HCI Tools | 0.33 | authoring | [@2611.21405](http://arxiv.org/abs/2611.21405) | null |
 | 2026-11-15 | **SGIP: Learning Scene-Grounded Interaction Priors for Scene-Aware Human Motion Prediction** | Character Motion Synthesis & Animation | 1.00 | human motion | [@2611.20076](http://arxiv.org/abs/2611.20076) | null |
 | 2026-11-15 | **Dynamics of Collective Diversity in Human-AI Co-Creation for Creative Tasks** | Sketch-based & Creative HCI Tools | 1.00 | human-AI co-creation | [@2611.33192](http://arxiv.org/abs/2611.33192) | null |
-| 2026-11-14 | **Spectral Steering: Local Inverse Geometry for Frozen Diffusion Generators** | Character Motion Synthesis & Animation | 1.00 | motion generation, character motion | [@2611.19572](http://arxiv.org/abs/2611.19572) | null |
-| 2026-11-14 | **ImpedanceMimic: Learned Impedance as Action Space for Force-Accurate Motion Imitation** | Character Motion Synthesis & Animation | 0.33 | physics-based motion | [@2611.19153](http://arxiv.org/abs/2611.19153) | null |
