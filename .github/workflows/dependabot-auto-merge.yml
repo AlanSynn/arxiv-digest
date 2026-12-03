@@ -1,0 +1,63 @@
+name: Dependabot auto-merge
+# Merges low-risk Dependabot updates (patch/minor version updates, security updates,
+# and GitHub Actions bumps) once CI is green, then re-triggers the deploy workflow
+# (merges made with GITHUB_TOKEN do not emit push events). Only Dependabot-authored
+# PRs are processed and the policy script is always read from the base branch.
+# Configuration is in the env
+# block below; policy lives in .github/scripts/dependabot_auto_merge.py.
+# Managed by ~/.local/share/github-maintainer (policies/cloud).
+on:
+  # Same-repository Dependabot branches get a write GITHUB_TOKEN on `pull_request`; the policy script is
+  # checked out from the BASE commit, never from the PR. (`pull_request_target` is blocked by default on
+  # public repositories since 2026-12-02 and would need a per-repository event policy.)
+  pull_request:
+    types: [opened, reopened, synchronize]
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+  issues: write
+  actions: write
+  security-events: read   # lets the policy script cross-check open Dependabot alerts
+  checks: read             # read check runs on private repositories
+  statuses: read           # read commit statuses on private repositories
+
+concurrency:
+  group: dependabot-auto-merge
+  cancel-in-progress: false
+
+env:
+  ALLOW_MINOR: "true"
+  ALLOW_PATCH_NO_CI: "true"
+  CI_WORKFLOWS: '[]'
+  CI_DISPATCH_WORKFLOW: ""
+  REQUIRED_CHECKS: '[]'
+  DEPLOY_WORKFLOW: ""
+  DEPLOY_INPUT: ""
+  MERGE_METHOD: "squash"
+  MENTION: "AlanSynn"
+  ALLOWED_PATHS: '[]'
+
+jobs:
+  auto-merge:
+    if: >-
+      (github.event_name == 'pull_request' && github.actor == 'dependabot[bot]' && startsWith(github.event.pull_request.head.ref, 'dependabot/')) ||
+      (github.event_name == 'workflow_run' && github.event.workflow_run.name != 'Dependabot auto-merge') ||
+      github.event_name == 'workflow_dispatch'
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - name: Checkout policy script (default branch only)
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with:
+          ref: ${{ github.event_name == 'pull_request' && github.event.pull_request.base.sha || github.sha }}
+          sparse-checkout: .github/scripts
+          sparse-checkout-cone-mode: false
+          persist-credentials: false
+      - name: Evaluate and merge
+        run: python3 .github/scripts/dependabot_auto_merge.py
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PYTHONUNBUFFERED: '1'
