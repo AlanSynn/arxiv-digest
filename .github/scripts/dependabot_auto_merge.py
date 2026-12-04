@@ -230,6 +230,9 @@ def evaluate(pr: dict, files: list[dict], runs: list[dict], statuses: list[dict]
     if bad:
         return False, [f"files outside manifests: {bad[:4]}"], False
     sec = is_security(pr, alerts)
+    head = pr["head"]["sha"]
+    mine = [c for c in runs if c.get("head_sha") == head and c.get("name") != "auto-merge"]
+    has_ci = bool(cfg["ci_workflows"])
     pairs = parse_updates(pr.get("title") or "", pr.get("body") or "")
     if not pairs:
         return False, ["no version pairs parsed"], sec
@@ -245,11 +248,10 @@ def evaluate(pr: dict, files: list[dict], runs: list[dict], statuses: list[dict]
         if lvl == "minor" and cfg["allow_minor"] and (semver(a)[0] != 0 or sec):
             # 0.x minors are allowed only for grouped SECURITY updates (CI must be green; majors are ignored anyway).
             continue
+        if lvl == "major" and cfg.get("allow_major") and semver(a)[0] != 0 and mine and has_ci:
+            # "Track latest" repositories: majors are merged only with green CI on the exact head (0.x majors excluded).
+            continue
         return False, [f"update level {lvl} not allowed ({a}->{b})"], sec
-    head = pr["head"]["sha"]
-    # Ignore this workflow's own check run (it is still in progress while we evaluate).
-    mine = [c for c in runs if c.get("head_sha") == head and c.get("name") != "auto-merge"]
-    has_ci = bool(cfg["ci_workflows"])
     for prefix in cfg["required_checks"]:
         matching = [c for c in mine if c["name"].startswith(prefix)]
         if not matching:
@@ -451,8 +453,40 @@ def evaluate_and_act(pr: dict, cfg: dict, default_branch: str, base_tip_date: st
     ci_failed = any(("check " in w and "failure" in w) or ("required check" in w and ("failure" in w or "cancelled" in w)) for w in why)
     policy_blocked_security = sec and not any("pending" in w or "missing" in w for w in why)
     if cfg["mention"] and (ci_failed or policy_blocked_security) and "author" not in " ".join(why):
+        if previously_decided(repo, pr["title"], package_names(pr)):
+            # The same update was already closed by policy (or merged) recently: Dependabot re-proposes it every
+            # run. Close it quietly instead of creating a new tracking issue every month.
+            try:
+                gh(f"/repos/{repo}/issues/{n}/comments", method="POST", body={"body": "Closed automatically: this exact update was already evaluated and closed under the maintenance policy (see the repository's closed pull requests / `Dependabot auto-merge` history). Dependabot re-proposes it on each run; it will be merged automatically only if CI turns green or the policy changes."})
+                gh(f"/repos/{repo}/pulls/{n}", method="PATCH", body={"state": "closed"})
+                print("   previously decided -> closed quietly (no new tracking issue)")
+            except Exception as exc:  # noqa: BLE001
+                print(f"   quiet close failed: {exc}")
+            return False
         flag_for_attention(repo, n, cfg["mention"], why, pr["title"], pr["html_url"])
         print("   flagged for attention")
+    return False
+
+
+def previously_decided(repo: str, title: str, packages: set[str] | None = None) -> bool:
+    """True when Dependabot already proposed the same update (same title, or a closed PR mentioning one of the
+    same packages) within the last 180 days and it was closed or merged -- i.e. a human/policy decision exists."""
+    try:
+        import datetime as _dt
+        since = (_dt.datetime.utcnow() - _dt.timedelta(days=180)).strftime("%Y-%m-%dT%H:%M:%SZ")
+        prs = gh(f"/repos/{repo}/pulls?state=closed&sort=updated&direction=desc&per_page=50") or []
+        for p in prs:
+            if p.get("user", {}).get("login") != "dependabot[bot]":
+                continue
+            if (p.get("closed_at") or "") < since:
+                break
+            t = p.get("title", "")
+            if t.strip() == title.strip():
+                return True
+            if packages and any(pk and pk in t for pk in packages):
+                return True
+    except Exception:  # noqa: BLE001
+        return False
     return False
 
 
@@ -463,6 +497,7 @@ def main() -> int:
     cfg = {
         "repo": repo,
         "allow_minor": env_bool("ALLOW_MINOR"),
+        "allow_major": env_bool("ALLOW_MAJOR"),
         "allow_patch_no_ci": env_bool("ALLOW_PATCH_NO_CI", "true"),
         "ci_workflows": env_list("CI_WORKFLOWS"),
         "ci_dispatch_workflow": os.environ.get("CI_DISPATCH_WORKFLOW", "").strip(),
