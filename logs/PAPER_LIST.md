@@ -196,5 +196,3 @@
 | 2026-11-23 | **Arcadian: Open-Source Humanoid Ecosystem for Accessible and Customizable Research and Education** | Computational Design, Mechanism & Fabrication | 0.25 | 3D printing | [@2611.29868](http://arxiv.org/abs/2611.29868) | null |
 | 2026-11-21 | **SenFabric: 3D Printing On-fabric Sensing Mechanisms for Smart Textiles** | Computational Design, Mechanism & Fabrication | 0.50 | 3D printing | [@2611.29016](http://arxiv.org/abs/2611.29016) | null |
 | 2026-11-21 | **Doing More with Less: Complex Manipulation with a Contact-Adaptive Robotic Hand** | Computational Design, Mechanism & Fabrication | 0.33 | mechanism design | [@2611.28675](http://arxiv.org/abs/2611.28675) | null |
-| 2026-11-20 | **TSIR: Ray-Traced Triangle Splats for Inverse Rendering** | Neural Rendering & Physics Simulation | 1.00 | inverse rendering, relightable | [@2611.27030](http://arxiv.org/abs/2611.27030) | null |
-| 2026-11-20 | **Self-Supervised Continuous-Time Depth Learning and Ego-Motion Estimation from Asynchronous Events** | Neural Rendering & Physics Simulation | 0.50 | differentiable rendering | [@2611.27509](http://arxiv.org/abs/2611.27509) | null |

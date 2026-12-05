@@ -3,10 +3,10 @@
 [![Stargazers][stars-shield]][stars-url]
 [![Issues][issues-shield]][issues-url]
 
-## 📚 Updated on 2026.12.04
+## 📚 Updated on 2026.12.05
 
 <details open>
-<summary>📑 Table of Contents — 2026-12-04</summary>
+<summary>📑 Table of Contents — 2026-12-05</summary>
 
 **By category**
 - [Character Motion Synthesis & Animation](#character-motion-synthesis--animation) (34)
@@ -16,7 +16,7 @@
 - [Sketch-based & Creative HCI Tools](#sketch-based--creative-hci-tools) (3)
 - [3D Understanding: Reconstruction & Generation](#3d-understanding-reconstruction--generation) (28)
 - [Embodied AI & Robot Learning](#embodied-ai--robot-learning) (29)
-- [Neural Rendering & Physics Simulation](#neural-rendering--physics-simulation) (23)
+- [Neural Rendering & Physics Simulation](#neural-rendering--physics-simulation) (21)
 - [Narrative & Long-form Audio](#narrative--long-form-audio) (5)
 
 </details>
@@ -62,7 +62,7 @@
 |**2026-11-25**|**MotionODE: Enhancing Autoregressive Text-to-Motion Generation with Continuous-Depth Modeling**|Zhaoxin Fan et.al.|[@2611.33826](http://arxiv.org/abs/2611.33826)|null|
 |**2026-11-25**|**MMotion: Collaborative Cross-Scale Memory for Text-to-Motion Generation**|Zhaoxin Fan et.al.|[@2611.33819](http://arxiv.org/abs/2611.33819)|null|
 
-<p align=right>(<a href=#updated-on-20261204>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261205>back to top</a>)</p>
 
 ## Vision-Language & Action Models (VLA/VLM)
 
@@ -104,7 +104,7 @@
 |**2026-12-03**|**Thor2: Force-Aware Humanoid Whole-Body Control from Aligned Motion-Force Priors**|Gangyang Li et.al.|[@2612.05666](http://arxiv.org/abs/2612.05666)|null|
 |**2026-12-03**|**When Does a Small VLA Pay Off? A Controlled Study of SmolVLA and Diffusion Policy on PushT**|Aniello Raffaele Patrone et.al.|[@2612.05650](http://arxiv.org/abs/2612.05650)|null|
 
-<p align=right>(<a href=#updated-on-20261204>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261205>back to top</a>)</p>
 
 ## World Models & Generative Video
 
@@ -150,7 +150,7 @@
 |**2026-12-02**|**AfterMath: Predicting 3D World Motion from Human and Robot Actions**|Suyu Ye et.al.|[@2612.04328](http://arxiv.org/abs/2612.04328)|null|
 |**2026-12-02**|**SparkStreamer: A unified acceleration framework for streaming audio-visual generation**|Yuxi Liu et.al.|[@2612.04263](http://arxiv.org/abs/2612.04263)|null|
 
-<p align=right>(<a href=#updated-on-20261204>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261205>back to top</a>)</p>
 
 ## Computational Design, Mechanism & Fabrication
 
@@ -162,7 +162,7 @@
 |**2026-11-21**|**SenFabric: 3D Printing On-fabric Sensing Mechanisms for Smart Textiles**|Yao Wang et.al.|[@2611.29016](http://arxiv.org/abs/2611.29016)|null|
 |**2026-11-21**|**Doing More with Less: Complex Manipulation with a Contact-Adaptive Robotic Hand**|Hyung Gon Shin et.al.|[@2611.28675](http://arxiv.org/abs/2611.28675)|null|
 
-<p align=right>(<a href=#updated-on-20261204>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261205>back to top</a>)</p>
 
 ## Sketch-based & Creative HCI Tools
 
@@ -172,7 +172,7 @@
 |**2026-11-24**|**Found in Translation: Five Entry Points to Translate AI Literacy Frameworks in the Design of Educational Materials**|Luis Morales-Navarro et.al.|[@2611.32377](http://arxiv.org/abs/2611.32377)|null|
 |**2026-11-23**|**The user who is not there: genealogy and critique of simulated users built with generative AI in UX testing**|José Carlos Arcoverde et.al.|[@2611.30674](http://arxiv.org/abs/2611.30674)|null|
 
-<p align=right>(<a href=#updated-on-20261204>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261205>back to top</a>)</p>
 
 ## 3D Understanding: Reconstruction & Generation
 
@@ -207,7 +207,7 @@
 |**2026-12-02**|**TRACE: Towards Scalable Tray-Level Insect Digitisation**|Ahalya Ravendran et.al.|[@2612.03718](http://arxiv.org/abs/2612.03718)|null|
 |**2026-12-02**|**EPGS-World: Contactable Physical Gaussian Worlds for Real-Time Simulation of Robot Interaction with Elastoplastic Environments**|Zhenyu Liang et.al.|[@2612.03496](http://arxiv.org/abs/2612.03496)|null|
 
-<p align=right>(<a href=#updated-on-20261204>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261205>back to top</a>)</p>
 
 ## Embodied AI & Robot Learning
 
@@ -243,7 +243,7 @@
 |**2026-12-01**|**Physical AI through Touch: From Embodied Perception and Learning to Foundation and World Models for Robotic Manipulation**|Mohsen Kaboli et.al.|[@2612.00636](http://arxiv.org/abs/2612.00636)|null|
 |**2026-11-30**|**Tactile-Based Robotic Object Manipulation: From Contact Perception and Sensorimotor Learning to Embodied Tactile Intelligence**|Mohsen Kaboli et.al.|[@2612.00432](http://arxiv.org/abs/2612.00432)|null|
 
-<p align=right>(<a href=#updated-on-20261204>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261205>back to top</a>)</p>
 
 ## Neural Rendering & Physics Simulation
 
@@ -273,7 +273,7 @@
 |**2026-11-20**|**Self-Supervised Continuous-Time Depth Learning and Ego-Motion Estimation from Asynchronous Events**|Sadiq O. Macaulay et.al.|[@2611.27509](http://arxiv.org/abs/2611.27509)|null|
 |**2026-11-20**|**TSIR: Ray-Traced Triangle Splats for Inverse Rendering**|Wentao Yang et.al.|[@2611.27030](http://arxiv.org/abs/2611.27030)|null|
 
-<p align=right>(<a href=#updated-on-20261204>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261205>back to top</a>)</p>
 
 ## Narrative & Long-form Audio
 
@@ -285,7 +285,7 @@
 |**2026-11-25**|**Investigation of generalization to unseen audio generation models in audio--text semantic-alignment score prediction**|Yuki Okamoto et.al.|[@2611.34626](http://arxiv.org/abs/2611.34626)|null|
 |**2026-11-23**|**LiveAudio: From Bidirectional to Autoregressive Diffusion for Real-Time Streaming Video-to-Audio Generation**|Yuxuan Jiang et.al.|[@2611.30714](http://arxiv.org/abs/2611.30714)|null|
 
-<p align=right>(<a href=#updated-on-20261204>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261205>back to top</a>)</p>
 
 [contributors-shield]: https://img.shields.io/github/contributors/AlanSynn/arxiv-digest.svg?style=for-the-badge
 [contributors-url]: https://github.com/AlanSynn/arxiv-digest/graphs/contributors
