@@ -3,7 +3,7 @@
 [![Stargazers][stars-shield]][stars-url]
 [![Issues][issues-shield]][issues-url]
 
-## 📚 Updated on 2026.12.05
+## 📚 Updated on 2026.12.06
 
 <details>
   <summary>Table of Contents</summary>
@@ -538,7 +538,7 @@
 - 2026-12-03, **TachinPose-VET: Egocentric 3D Hand Tracking with Vision, Electromagnetic, and Tactile Sensing**, Baojun Guo et.al., Paper: [@2612.04906](http://arxiv.org/abs/2612.04906)
 > **Abstract:** Egocentric (EGO) data play a critical role in training robot foundation models. High-quality egocentric data for embodied foundation models can be substantially more useful when paired with accurate hand pose and contact information; such information is currently acquired primarily using sensing gloves. However, sensing gloves alter the visual appearance of the hand, degrading the performance of hand trackers designed for bare hands and thereby reducing hand-tracking accuracy. We present TachinPose-VET, an egocentric 3D hand tracking framework that fuses stereo vision with wrist-local electromagnetic sensing (EMF) and full-hand tactile signals from TachinGlove_Pro-E gloves under optical motion capture (MoCap) supervision. We evaluate four modality configurations on a dataset of 161 synchronized MoCap-supervised sessions using a session-disjoint split. Compared with the EgoHand-based stereo visual baseline, the full model reduces Procrustes-aligned mean per-joint position error (PA-MPJPE) by 27.47%, wrist-relative MPJPE (Rel-MPJPE) by 14.04%, and camera-space absolute MPJPE (Abs-MPJPE) by 4.63%. EMF observations account for most of the articulation improvement, while tactile signals provide additional gains when fused with EMF.
 
-<p align=right>(<a href=#updated-on-20261205>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261206>back to top</a>)</p>
 
 ## Computational Design, Mechanism & Fabrication
 
@@ -623,7 +623,7 @@
 - 2026-11-27, **Computational Design of Customized Tendon-Driven Origami End-Effectors for Enveloping Grasp**, Zizhuo Wang et.al., Paper: [@2611.37275](http://arxiv.org/abs/2611.37275)
 > **Abstract:** Robotic grasping is key to daily and industrial manipulation. Object-specific grippers can exploit known geometry to improve reliability while reducing control complexity. Origami-inspired designs are well suited to these applications because their crease patterns enable predictable, programmable shape transformations. Yet mapping a target object to a deployable origami gripper remains challenging: the origami structure must fit the object, satisfy foldability and fabrication constraints, and support compact actuation. We present an integrated computational design and fabrication pipeline for customized, tendon-driven origami end-effectors for enveloping grasp. Given a target mesh, our method uses reinforcement learning in simulation to automatically design an axisymmetric enveloping gripper and generate its crease pattern. We fabricate the resulting structure using laminated sheets and integrate it with a compact single-motor tendon actuation module. Experiments on YCB objects demonstrate a 100% target-object grasp success rate and quasi-static maximum holding forces of 29.50 to 130.13 N (16.7 to 83.2 times the gripper's weight) across the four target objects. These results validate the feasibility and effectiveness of the proposed computational design, fabrication, and actuation pipeline for customized origami grippers.
 
-<p align=right>(<a href=#updated-on-20261205>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261206>back to top</a>)</p>
 
 ## Sketch-based & Creative HCI Tools
 
@@ -768,7 +768,7 @@
 - 2026-11-28, **Passive Mechanical Interfaces for Movement-Based Interaction**, Jiawen Yao et.al., Paper: [@2611.38380](http://arxiv.org/abs/2611.38380)
 > **Abstract:** Recent research in personal fabrication has enabled the creation of passive interactive materials; however, these works predominantly focus on contact-based input, such as pressing, bending, or twisting. We introduce our work, a mechanical construction strategy that extends this capability to inertial motion, enabling passive objects to sense and respond to movements like shaking, swinging, and tilting without external power. By embedding mass within 3D-printed constraints, our work provides a modular system for responding to instantaneous, continuous, and state-based motions. To make these mechanisms customizable and accessible, we developed a parametric design tool that allows users to define desired motion behaviors and tune the underlying geometric parameters to generate corresponding inertial motion-enabled 3D models. Finally, we demonstrate our approach through a range of electronics-free inertia-based interactive applications, from adding the affordance of everyday objects to supporting embodied activities.
 
-<p align=right>(<a href=#updated-on-20261205>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261206>back to top</a>)</p>
 
 ## Vision-Language & Action Models (VLA/VLM)
 
@@ -6095,7 +6095,7 @@
 - 2026-12-03, **When Does a Small VLA Pay Off? A Controlled Study of SmolVLA and Diffusion Policy on PushT**, Aniello Raffaele Patrone et.al., Paper: [@2612.05650](http://arxiv.org/abs/2612.05650)
 > **Abstract:** Vision-language-action (VLA) models promise general robot policies built on pretrained vision-language models, but most results come from large GPUs, large datasets and multi-task benchmarks. We ask what a small pretrained VLA is worth on a single narrow task with a consumer GPU. We compare SmolVLA (450M parameters) with Diffusion Policy trained from scratch on PushT, using 100 evaluation episodes on fixed start positions, three training seeds for every headline configuration and paired significance tests. The answer depends on what is held equal and on how each method is configured. At equal training steps SmolVLA wins clearly (42% vs. 10% success) and needs fewer demonstrations. Its default recipe, however, keeps the vision encoder frozen: it collapses under pixel noise and without its training instruction, and at equal training compute Diffusion Policy matches it. Adapting only the vision encoder makes SmolVLA the most accurate and most robust policy in our study (68% success, 54-61% under perturbations) and at least as good as Diffusion Policy at equal compute. Conversely, Diffusion Policy's apparent inference cost disappears with a 10-step DDIM sampler (212 ms per action chunk on a laptop GPU). We release code, configurations and per-episode results.
 
-<p align=right>(<a href=#updated-on-20261205>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261206>back to top</a>)</p>
 
 ## World Models & Generative Video
 
@@ -9338,7 +9338,7 @@
 - 2026-12-02, **The Inactivity Shortcut: Improving Physics Rewards and Metrics in Inference-Time Scaling for Video Generation**, Hebao Zhu et.al., Paper: [@2612.04640](http://arxiv.org/abs/2612.04640)
 > **Abstract:** Best-of-N selection with a physical-plausibility reward is a common inference-time scaling strategy for video generation: a pretrained generator samples candidate videos, and a reward model keeps the most plausible one. We show that this pipeline is vulnerable to an inactivity shortcut: videos with less motion can score higher without being more physically plausible, a bias that affects both the reward that selects videos and the metric that evaluates them. First, PhysicsIQ's spatiotemporal IoU gives full credit when both generated and reference frames lack detected motion, explaining most of the score increase under WMReward selection in our diagnostic experiment. We introduce PhysicsIQ*, which removes this credit, updates reference normalization, and agrees more closely with blinded human judgments. Second, WMReward, based on V-JEPA 2 prediction error, favors blurred estimates and completed videos with less detected motion. We propose the Motion-Texture Reward (MTR), a training-free rule that screens candidates for motion and texture before ranking them with WMReward. The inference-time scaling experiment results show MTR achieves the highest PhysicsIQ* scores compared with the baseline methods for three tested generators. We further demonstrate its generalizability through direct transfer from PhysicsIQ to VideoPhy without hyperparameter retuning, improving semantic adherence over WMReward on two text-to-video generators. These findings motivate joint audits of selection rewards and evaluation metrics when assessing physical improvements.
 
-<p align=right>(<a href=#updated-on-20261205>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261206>back to top</a>)</p>
 
 ## 3D Understanding: Reconstruction & Generation
 
@@ -11111,7 +11111,7 @@
 - 2026-12-02, **D-FCGS++: Enhanced Feedforward Compression of Dynamic Gaussian Splatting for Streamable Free-Viewpoint Videos**, Zhengxue Cheng et.al., Paper: [@2612.04449](http://arxiv.org/abs/2612.04449)
 > **Abstract:** Dynamic 3D Gaussian Splatting (3DGS) has emerged as a powerful representation for high-fidelity free-viewpoint video (FVV). However, existing compression approaches tightly couple scene reconstruction with compression, demanding time-consuming, per-scene optimization that precludes zero-shot generalization and hinders scalable streaming. To overcome this limitation, we propose \textbf{D-FCGS++}, a novel feedforward compression framework that enables optimization-free, inter-frame coding for {Gaussian sequences with consistent point counts and point indices.}. Our pipeline systematically organizes dynamic sequences into a Group-of-Frames (GoF) structure and designs dedicated compression tools for the first frame ($I_0$), key frames ($I_{key}$), and predictive frames ($P$). To strictly preserve temporal point indexing, we explicitly decouple geometry from appearance during compression. Specifically, spatial position motions are losslessly encoded without neural processing, while dense attribute motions for $P$-frames are predictively compressed using a highly efficient neural autoencoder. Additionally, to gracefully handle emerging complex motions, we introduce an independent residual branch that isolates and merges unaligned new Gaussians just prior to rendering, boosting visual details at negligible cost. Extensive experiments across diverse datasets demonstrate that D-FCGS++ achieves a state-of-the-art rate-distortion trade-off. Notably, it delivers a significant $17\times$ reduction in overall storage on N3V dataset, without per-scene optimization compared to existing method 3DGStream, with isolated $P$-frame compression ratios exceeding $60\times$, all while maintaining comparable high-fidelity rendering. This highly efficient, scene-agnostic paradigm paves the way for practical, real-time streaming of immersive 4D scenes.
 
-<p align=right>(<a href=#updated-on-20261205>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261206>back to top</a>)</p>
 
 ## Embodied AI & Robot Learning
 
@@ -12366,7 +12366,7 @@
 - 2026-12-02, **EgoArt: Learning 3D Articulation Affordances from Egocentric Human Interaction Videos**, Andrew Sangwoo Ye et.al., Paper: [@2612.04728](http://arxiv.org/abs/2612.04728)
 > **Abstract:** Manipulating articulated objects requires identifying the relevant part and predicting how it can move. We present EgoArt, an instruction-conditioned model that grounds the task-relevant part from a single RGB image and predicts its 3D articulation affordance, including the mask, interaction point, motion type, axis, hinge, and motion extent. These predictions directly define a 3D interaction trajectory. To reduce reliance on limited 3D annotations, we bridge 2D human hand trajectories and 3D articulation through an analytic trajectory generator, allowing egocentric videos without 3D labels to supervise explicit articulation parameters. The same formulation also supports joint training with 3D-labelled data, for which we derive a closed-form trajectory loss that requires neither explicit trajectory sampling nor annotated motion extent. Trained jointly on SceneFun3D, HOI4D, EPIC-KITCHENS, and ARCTIC, EgoArt improves axis and hinge estimation over prior image-based articulation methods while generalizing to object categories seen only in 2D human video.
 
-<p align=right>(<a href=#updated-on-20261205>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261206>back to top</a>)</p>
 
 ## Narrative & Long-form Audio
 
@@ -12473,7 +12473,7 @@
 - 2026-12-02, **GASA: A Structured Alignment Benchmark for Text-to-Audio Generation**, Yuan Zhang et.al., Paper: [@2612.04530](http://arxiv.org/abs/2612.04530)
 > **Abstract:** Text-to-audio generation has advanced faster than the methods used to evaluate it. Models are known to miss parts of a prompt, but prevailing measures judge a generated clip against its prompt as a whole and cannot show which parts are missed or where research should focus. We introduce the Generative Audio Structured Alignment (GASA) benchmark. GASA treats prompt fidelity as structured alignment, organizing the properties of a scene description into 25 fields and judging each field with a large audio-language model. Because such judges may answer from text-only priors without listening, we validate judge probes on real caption-audio pairs against a Gaussian-noise control, keeping for each field the probe whose accuracy depends most on the audio. Human raters answering the same probes on generated clips confirm that the judge detects 23 of the 25 fields in generated audio and set the ceiling each field score can attain. Using this validated judge, we evaluate 11 models on 2,500 generation prompts (100 per field). Scores vary far more across fields than across models, and every model leaves several fields near the control. Source identity is strongest, static acoustic properties weakest, and pitch and timbre are rendered more faithfully as changes than as static levels. GASA pinpoints where each model fails, giving researchers specific targets and a measure of progress toward models that realize every part of a prompt.
 
-<p align=right>(<a href=#updated-on-20261205>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261206>back to top</a>)</p>
 
 ## Neural Rendering & Physics Simulation
 
@@ -12726,7 +12726,7 @@
 - 2026-12-03, **Geometry-Aware Neural Rendering for High-Resolution Novel View Synthesis**, Jialiang Wang et.al., Paper: [@2612.04927](http://arxiv.org/abs/2612.04927)
 > **Abstract:** High-resolution feed-forward 3D Gaussian Splatting (3DGS) remains constrained by costly geometric reconstruction and difficulty preserving fine appearance details. Rendering refiners can improve visual quality but may produce source-inconsistent details when cross-view correspondences are learned implicitly. We present GeoSharp, a geometry-aware neural rendering framework that uses reliable coarse geometry to guide high-resolution appearance reconstruction at both the primitive and image levels. Specifically, we construct point-wise neural Gaussian primitives on shared 3D points recovered from low-resolution geometry, encoding high-resolution source appearance in compact features for lightweight image-space decoding. A geometry-aware refinement network then uses Gaussian-derived correspondences and deformable source feature aggregation to recover source-consistent details in a single forward pass. Extensive experiments on three benchmarks demonstrate that GeoSharp achieves state-of-the-art performance in 2K novel view synthesis, while maintaining high rendering and refinement efficiency.
 
-<p align=right>(<a href=#updated-on-20261205>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261206>back to top</a>)</p>
 
 ## Motion Authoring, Editing & Retargeting
 
@@ -12757,7 +12757,7 @@
 - 2026-11-05, **REACT: Towards Real-Time Completion of Skeletal Motion Signals**, P. de Clermont Gallerande et.al., Paper: [@2611.08301](http://arxiv.org/abs/2611.08301)
 > **Abstract:** Tracking user motion in interactive and immersive applications is increasingly common (e.g., video games, XR systems, smartphones). Yet, processing and transmitting human motion data remain critical challenges, as current approaches strongly rely on the quality of the tracked motion signals. In general, affordable motion-capture systems may produce unnatural animations in the presence of calibration errors, occlusions, sensor drift, high-frequency noise, or other artifacts. More specifically, we simulate occlusions and high-frequency noise and propose to mitigate their effects with REACT, an interactive online motion-completion framework operating causally, frame by frame, without look-ahead. REACT is an S4-based autoregressive model that coordinates complementary motion estimates under specific reliability-dependent constraints and exposes several interpretable internal signals. We present a system-level contribution consisting of a structured formulation of interactive motion completion together with a coherent instantiation of this formulation. We evaluate REACT against several causal baselines and architectural variants under varying levels of occlusion severity, and report their respective inference latencies. Our results show that REACT achieves a relevant compromise between reconstruction accuracy, update smoothness, and interactive inference. Finally, we characterize how its fusion behaviour changes under missing input observations.
 
-<p align=right>(<a href=#updated-on-20261205>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261206>back to top</a>)</p>
 
 [contributors-shield]: https://img.shields.io/github/contributors/AlanSynn/arxiv-digest.svg?style=for-the-badge
 [contributors-url]: https://github.com/AlanSynn/arxiv-digest/graphs/contributors

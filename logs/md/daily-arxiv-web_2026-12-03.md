@@ -3,7 +3,7 @@
 [![Stargazers][stars-shield]][stars-url]
 [![Issues][issues-shield]][issues-url]
 
-## 📚 Updated on 2026.12.05
+## 📚 Updated on 2026.12.06
 
 <details>
   <summary>Table of Contents</summary>
@@ -91,7 +91,7 @@
 - 2026-11-25, **MMotion: Collaborative Cross-Scale Memory for Text-to-Motion Generation**, Zhaoxin Fan et.al., Paper: [@2611.33819](http://arxiv.org/abs/2611.33819)
 > **Abstract:** Text-to-motion generation aims to synthesize realistic human motions from natural-language descriptions, enabling applications in animation, virtual avatars, and embodied agents. Despite recent progress, existing methods either retrieve motion exemplars or retain long-range context, but rarely exploit memory to jointly reason about semantics, dynamics, and generation history. In this paper, we propose MMotion, a collaborative multi-scale memory framework that unifies scale-conditioned semantic retrieval, latent dynamics modeling, and causal working memory. Specifically, semantic memory provides motion priors at different generation scales, dynamics memory captures latent state transitions, and working memory preserves causal context from previously generated motions. A collaborative fusion mechanism integrates these complementary memories to determine what motion to generate, how it should evolve, and how it should remain consistent with its history. MMotion is architecture-agnostic and can be readily integrated into both diffusion-based and next scale autoregressive models. Extensive experiments across standard benchmarks and diverse backbones demonstrate consistent improvements over strong baselines.
 
-<p align=right>(<a href=#updated-on-20261205>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261206>back to top</a>)</p>
 
 ## Vision-Language & Action Models (VLA/VLM)
 
@@ -166,7 +166,7 @@
 - 2026-12-03, **When Does a Small VLA Pay Off? A Controlled Study of SmolVLA and Diffusion Policy on PushT**, Aniello Raffaele Patrone et.al., Paper: [@2612.05650](http://arxiv.org/abs/2612.05650)
 > **Abstract:** Vision-language-action (VLA) models promise general robot policies built on pretrained vision-language models, but most results come from large GPUs, large datasets and multi-task benchmarks. We ask what a small pretrained VLA is worth on a single narrow task with a consumer GPU. We compare SmolVLA (450M parameters) with Diffusion Policy trained from scratch on PushT, using 100 evaluation episodes on fixed start positions, three training seeds for every headline configuration and paired significance tests. The answer depends on what is held equal and on how each method is configured. At equal training steps SmolVLA wins clearly (42% vs. 10% success) and needs fewer demonstrations. Its default recipe, however, keeps the vision encoder frozen: it collapses under pixel noise and without its training instruction, and at equal training compute Diffusion Policy matches it. Adapting only the vision encoder makes SmolVLA the most accurate and most robust policy in our study (68% success, 54-61% under perturbations) and at least as good as Diffusion Policy at equal compute. Conversely, Diffusion Policy's apparent inference cost disappears with a 10-step DDIM sampler (212 ms per action chunk on a laptop GPU). We release code, configurations and per-episode results.
 
-<p align=right>(<a href=#updated-on-20261205>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261206>back to top</a>)</p>
 
 ## World Models & Generative Video
 
@@ -249,7 +249,7 @@
 - 2026-12-02, **SparkStreamer: A unified acceleration framework for streaming audio-visual generation**, Yuxi Liu et.al., Paper: [@2612.04263](http://arxiv.org/abs/2612.04263)
 > **Abstract:** MiniMax-H3, a 33B diffusion model, generates video with stereo sound at a quality smaller models cannot match, but it renders whole clips offline, and its weights do not fit on a consumer card. SparkStreamer is a unified acceleration framework for streaming audio-visual generation: it turns the frozen H3 into a model that generates video and stereo sound chunk by chunk (0.7 s of 24 fps video per 5-latent chunk, 4 denoising steps), from text, a first frame and a camera trajectory, for 20 s video generation. Sparse attention and MXFP8 quantization enter the pipeline as training stages, each placed where streaming makes it learnable, so the released model is the accelerated model. A 20 s rollout generates 22.0x faster than native H3 on four H200 GPUs (33.0 s DiT, 14.6 fps); on four consumer RTX 5090 GPUs without NVLink, a 20 s rollout of the Stage-5 model finishes end to end in 96.62 s (23.3x faster than 50-step native H3 at 2,250 s) with constant per-chunk latency, and a single RTX 5090 runs this full 33B audio-visual model, finishing a 6.6 s request in 126.7 s within 29.1 GiB.
 
-<p align=right>(<a href=#updated-on-20261205>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261206>back to top</a>)</p>
 
 ## Computational Design, Mechanism & Fabrication
 
@@ -264,7 +264,7 @@
 - 2026-11-21, **Doing More with Less: Complex Manipulation with a Contact-Adaptive Robotic Hand**, Hyung Gon Shin et.al., Paper: [@2611.28675](http://arxiv.org/abs/2611.28675)
 > **Abstract:** Anthropomorphic robotic hands offer the potential to manipulate objects designed for human hands in environments adapted to human use. However, developing a robotic hand that replicates the human hand in terms of morphology, degrees of freedom, force output, durability, and sensing capabilities remains a formidable challenge, as these requirements inherently involve trade-offs. Here, we propose a robotic hand mechanism designed to address several of these trade-offs by enabling contact-adaptive finger motion, slender fingers, a wide grasping range, and sustained gripping force. We also introduce a motion glove based on quaternion swing-twist decomposition to extract human manipulation intentions and translate them into robotic hand commands, along with a forearm-mounted interface designed to enhance the operator's sense of embodiment. Experimental demonstrations show that a robotic hand with limited active degrees of freedom and no tactile sensing can perform complex tasks, including smartphone pickup and charging, in-hand manipulation, object unboxing and repackaging, and cutting and tying cords, through the combination of the proposed mechanism and effective bimanual coordination.
 
-<p align=right>(<a href=#updated-on-20261205>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261206>back to top</a>)</p>
 
 ## Sketch-based & Creative HCI Tools
 
@@ -275,7 +275,7 @@
 - 2026-11-23, **The user who is not there: genealogy and critique of simulated users built with generative AI in UX testing**, José Carlos Arcoverde et.al., Paper: [@2611.30674](http://arxiv.org/abs/2611.30674)
 > **Abstract:** Usability testing depends on people, and people's time does not speed up at the pace that software production demands. Large language models (LLMs) now promise to remove people from testing by generating simulated users that browse websites, answer questionnaires and give interviews. This paper examines how academic research understands that promise. It combines a critical literature review with a genealogical reading that follows the simulated user from the cognitive models of the 1980s to current generative agents. The paper makes four claims. First, testing without the user is an old aim of human-computer interaction (HCI), and cost has always justified it. Second, the validity criterion for user models shifted from predictive precision to believability, and recent studies that return to precision report weak results. Third, simulated participants conflict with the values of academic research and with methods that treat participation as a political right, with Participatory Design as the limit case. Fourth, the Latin American literature found in this review uses generative AI to support expert inspection and contains no study of synthetic users. That gap leaves open questions about who gets represented and about research ethics regulation in Brazil. The paper closes with an agenda of open problems. As part of its method, it reports that the review itself used an LLM as research assistant, and it discusses what that implies.
 
-<p align=right>(<a href=#updated-on-20261205>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261206>back to top</a>)</p>
 
 ## 3D Understanding: Reconstruction & Generation
 
@@ -336,7 +336,7 @@
 - 2026-12-02, **EPGS-World: Contactable Physical Gaussian Worlds for Real-Time Simulation of Robot Interaction with Elastoplastic Environments**, Zhenyu Liang et.al., Paper: [@2612.03496](http://arxiv.org/abs/2612.03496)
 > **Abstract:** Physically augmented Gaussian splatting can turn real environments into digital twins for training embodied agents. Extending these worlds to deformable terrain is difficult: Gaussian primitives usually serve only as a visual layer, so contact acts on geometry other than the rendered one, and accurate elastoplastic solvers such as the material point method (MPM) are too costly for real-time interaction. We present EPGS-World, a framework for real-time simulation of robot interaction with elastoplastic Gaussian environments. Contactable deformable Gaussian primitives share one evolving covariance for rendering and contact, and an elastic fabric (EF) law prevents elongated or flattened Gaussians under plastic flow. Windowed multiresolution simulation concentrates fine resolution around anticipated robot contact and integrates only an active window following the robot. A cooperative multi-GPU solver groups coupled contacts into clusters and exchanges data through host memory without peer-to-peer links. Experiments on five reconstructed scenes show that EPGS-World keeps contact on the rendered Gaussians more faithfully than prior physical Gaussian methods and, unlike prior elastoplastic solvers, runs in real time on consumer GPUs. EPGS-World provides embodied agents with simulation worlds for training, testing, and benchmarking interactive behaviors on deformable terrains, combining visual realism, continuum physical fidelity, and real-time throughput on consumer hardware.
 
-<p align=right>(<a href=#updated-on-20261205>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261206>back to top</a>)</p>
 
 ## Embodied AI & Robot Learning
 
@@ -399,7 +399,7 @@
 - 2026-11-30, **Tactile-Based Robotic Object Manipulation: From Contact Perception and Sensorimotor Learning to Embodied Tactile Intelligence**, Mohsen Kaboli et.al., Paper: [@2612.00432](http://arxiv.org/abs/2612.00432)
 > **Abstract:** Robotic object manipulation in unstructured environments requires intelligent systems to perceive, interpret, and regulate physical interactions under uncertainty. Although significant advances in visual perception and robot learning have improved manipulation capabilities, vision alone cannot reliably characterize local contact conditions, friction, compliance, incipient slip, internal object dynamics, or physical interactions under occlusion. Tactile sensing provides complementary information that enables robots to infer object properties, estimate interaction states, adapt manipulation strategies, and anticipate the physical consequences of their actions. This review presents a unified perspective on tactile-based robotic object manipulation, encompassing tactile sensing technologies, contact representations, active and interactive perception, object property inference, grasp stabilization, dexterous manipulation, deformable and articulated object manipulation, and multimodal sensorimotor learning. Existing approaches are organized according to their functional roles within the perception-prediction-action loop, rather than solely according to sensing modalities or computational techniques. Particular attention is devoted to cross-modal learning, uncertainty-aware exploration, predictive contact modeling, tactile foundation models, and embodied world models.
 
-<p align=right>(<a href=#updated-on-20261205>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261206>back to top</a>)</p>
 
 ## Neural Rendering & Physics Simulation
 
@@ -450,7 +450,7 @@
 - 2026-11-20, **TSIR: Ray-Traced Triangle Splats for Inverse Rendering**, Wentao Yang et.al., Paper: [@2611.27030](http://arxiv.org/abs/2611.27030)
 > **Abstract:** Inverse rendering enables realistic relighting for visual effects and augmented reality. However, overlapping Gaussian primitives complicate surface recovery and require costly multi-layer traversal and compositing for light transport. We propose TSIR, a two-stage inverse rendering method that reconstructs relightable triangle splats from multi-view images. The first stage prepares opaque triangle splats with learnable vertex shading normals. The second stage directly traces these surfaces to estimate materials through Monte Carlo integration of direct illumination and indirect reflections, reducing reliance on multi-layer compositing. Anti-aliasing improves rendering quality while maintaining efficiency. Experiments demonstrate higher relighting quality than the evaluated baselines and more efficient anti-aliasing than supersampling.
 
-<p align=right>(<a href=#updated-on-20261205>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261206>back to top</a>)</p>
 
 ## Narrative & Long-form Audio
 
@@ -465,7 +465,7 @@
 - 2026-11-23, **LiveAudio: From Bidirectional to Autoregressive Diffusion for Real-Time Streaming Video-to-Audio Generation**, Yuxuan Jiang et.al., Paper: [@2611.30714](http://arxiv.org/abs/2611.30714)
 > **Abstract:** Video-to-audio generation synthesizes sound that matches a video in content and timing, with applications ranging from film post-production to live streaming, games and interactive world models. Interactive applications receive video continuously and need the sound to follow it in real time, yet most existing video-to-audio models are bidirectional and must observe an entire clip before producing any sound. We propose LiveAudio, a streaming video-to-audio framework that generates high-quality and synchronized audio in real time while the video is playing. In contrast to prior streaming models trained from scratch, LiveAudio converts a bidirectional model into a streaming generator so as to build on its audio quality and synchronization. LiveAudio generates audio block by block, and each block depends only on the video that has already been played. The streaming generator is obtained from the bidirectional model through progressive causal fine-tuning and distillation, so that each block needs only a few sampling steps. Experiments on VGGSound show that LiveAudio outperforms existing streaming models in audio quality and synchronization, and surpasses the bidirectional model it starts from in synchronization. On a single A100 GPU, it runs in real time with a real-time factor of 0.79 and a time to first frame of 143 ms. Audio samples are available at https://streamaudio.github.io.
 
-<p align=right>(<a href=#updated-on-20261205>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261206>back to top</a>)</p>
 
 [contributors-shield]: https://img.shields.io/github/contributors/AlanSynn/arxiv-digest.svg?style=for-the-badge
 [contributors-url]: https://github.com/AlanSynn/arxiv-digest/graphs/contributors

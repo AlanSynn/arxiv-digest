@@ -194,5 +194,3 @@
 | 2026-11-23 | **DiffSimp: Differentiable Mesh Simplification for Gradient-Based Low-Poly Modeling** | Neural Rendering & Physics Simulation | 0.33 | inverse rendering | [@2611.31018](http://arxiv.org/abs/2611.31018) | null |
 | 2026-11-23 | **AvatarAnyone: Agentic Reconstruction of Mesh-Based Layered Avatars from YouTube Video** | Neural Rendering & Physics Simulation | 0.33 | cloth simulation | [@2611.30777](http://arxiv.org/abs/2611.30777) | null |
 | 2026-11-23 | **Arcadian: Open-Source Humanoid Ecosystem for Accessible and Customizable Research and Education** | Computational Design, Mechanism & Fabrication | 0.25 | 3D printing | [@2611.29868](http://arxiv.org/abs/2611.29868) | null |
-| 2026-11-21 | **SenFabric: 3D Printing On-fabric Sensing Mechanisms for Smart Textiles** | Computational Design, Mechanism & Fabrication | 0.50 | 3D printing | [@2611.29016](http://arxiv.org/abs/2611.29016) | null |
-| 2026-11-21 | **Doing More with Less: Complex Manipulation with a Contact-Adaptive Robotic Hand** | Computational Design, Mechanism & Fabrication | 0.33 | mechanism design | [@2611.28675](http://arxiv.org/abs/2611.28675) | null |

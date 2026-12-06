@@ -3,16 +3,16 @@
 [![Stargazers][stars-shield]][stars-url]
 [![Issues][issues-shield]][issues-url]
 
-## 📚 Updated on 2026.12.05
+## 📚 Updated on 2026.12.06
 
 <details open>
-<summary>📑 Table of Contents — 2026-12-05</summary>
+<summary>📑 Table of Contents — 2026-12-06</summary>
 
 **By category**
 - [Character Motion Synthesis & Animation](#character-motion-synthesis--animation) (34)
 - [Vision-Language & Action Models (VLA/VLM)](#vision-language--action-models-vlavlm) (35)
 - [World Models & Generative Video](#world-models--generative-video) (39)
-- [Computational Design, Mechanism & Fabrication](#computational-design-mechanism--fabrication) (5)
+- [Computational Design, Mechanism & Fabrication](#computational-design-mechanism--fabrication) (3)
 - [Sketch-based & Creative HCI Tools](#sketch-based--creative-hci-tools) (3)
 - [3D Understanding: Reconstruction & Generation](#3d-understanding-reconstruction--generation) (28)
 - [Embodied AI & Robot Learning](#embodied-ai--robot-learning) (29)
@@ -285,7 +285,7 @@
 |**2026-12-03**|**In4Graph: Incremental Global-Temporal 4D Scene Graph Generation for Dynamic Human Environments**|Jaewon Bae et.al.|[@2612.04994](http://arxiv.org/abs/2612.04994)|null|
 |**2026-12-03**|**TachinPose-VET: Egocentric 3D Hand Tracking with Vision, Electromagnetic, and Tactile Sensing**|Baojun Guo et.al.|[@2612.04906](http://arxiv.org/abs/2612.04906)|null|
 
-<p align=right>(<a href=#updated-on-20261205>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261206>back to top</a>)</p>
 
 ## Computational Design, Mechanism & Fabrication
 
@@ -332,7 +332,7 @@
 |**2026-11-25**|**CoTAMP: Cooperative Task and Motion Planning for Quadruped Robots with Large Language Models**|Woojin Kim et.al.|[@2611.33911](http://arxiv.org/abs/2611.33911)|null|
 |**2026-11-27**|**Computational Design of Customized Tendon-Driven Origami End-Effectors for Enveloping Grasp**|Zizhuo Wang et.al.|[@2611.37275](http://arxiv.org/abs/2611.37275)|null|
 
-<p align=right>(<a href=#updated-on-20261205>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261206>back to top</a>)</p>
 
 ## Sketch-based & Creative HCI Tools
 
@@ -409,7 +409,7 @@
 |**2026-11-15**|**Dynamics of Collective Diversity in Human-AI Co-Creation for Creative Tasks**|Manh Hung Nguyen et.al.|[@2611.33192](http://arxiv.org/abs/2611.33192)|null|
 |**2026-11-28**|**Passive Mechanical Interfaces for Movement-Based Interaction**|Jiawen Yao et.al.|[@2611.38380](http://arxiv.org/abs/2611.38380)|null|
 
-<p align=right>(<a href=#updated-on-20261205>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261206>back to top</a>)</p>
 
 ## Vision-Language & Action Models (VLA/VLM)
 
@@ -3077,7 +3077,7 @@
 |**2026-12-03**|**Thor2: Force-Aware Humanoid Whole-Body Control from Aligned Motion-Force Priors**|Gangyang Li et.al.|[@2612.05666](http://arxiv.org/abs/2612.05666)|null|
 |**2026-12-03**|**When Does a Small VLA Pay Off? A Controlled Study of SmolVLA and Diffusion Policy on PushT**|Aniello Raffaele Patrone et.al.|[@2612.05650](http://arxiv.org/abs/2612.05650)|null|
 
-<p align=right>(<a href=#updated-on-20261205>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261206>back to top</a>)</p>
 
 ## World Models & Generative Video
 
@@ -4703,7 +4703,7 @@
 |**2026-12-03**|**Nostos: Towards Place Permanence in Interactive World Generation**|Guoxi Huang et.al.|[@2612.04759](http://arxiv.org/abs/2612.04759)|null|
 |**2026-12-02**|**The Inactivity Shortcut: Improving Physics Rewards and Metrics in Inference-Time Scaling for Video Generation**|Hebao Zhu et.al.|[@2612.04640](http://arxiv.org/abs/2612.04640)|null|
 
-<p align=right>(<a href=#updated-on-20261205>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261206>back to top</a>)</p>
 
 ## 3D Understanding: Reconstruction & Generation
 
@@ -5594,7 +5594,7 @@
 |**2026-12-02**|**Automated 3D Damage Mapping of Historical Covered Timber Bridges Using Multi-View UAV Imagery**|Aser M. Eissa et.al.|[@2612.04619](http://arxiv.org/abs/2612.04619)|null|
 |**2026-12-02**|**D-FCGS++: Enhanced Feedforward Compression of Dynamic Gaussian Splatting for Streamable Free-Viewpoint Videos**|Zhengxue Cheng et.al.|[@2612.04449](http://arxiv.org/abs/2612.04449)|null|
 
-<p align=right>(<a href=#updated-on-20261205>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261206>back to top</a>)</p>
 
 ## Embodied AI & Robot Learning
 
@@ -6226,7 +6226,7 @@
 |**2026-12-03**|**GEAR: Bridging the Planner-Actor Gap via Gradient-Aligned Policy Extraction**|Yao-Hui Li et.al.|[@2612.04799](http://arxiv.org/abs/2612.04799)|null|
 |**2026-12-02**|**EgoArt: Learning 3D Articulation Affordances from Egocentric Human Interaction Videos**|Andrew Sangwoo Ye et.al.|[@2612.04728](http://arxiv.org/abs/2612.04728)|null|
 
-<p align=right>(<a href=#updated-on-20261205>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261206>back to top</a>)</p>
 
 ## Narrative & Long-form Audio
 
@@ -6284,7 +6284,7 @@
 |**2026-11-30**|**V2SA-Bench: A Source-Aware Benchmark for Video-to-Spatial Audio Generation**|Saksham Singh Kushwaha et.al.|[@2611.40630](http://arxiv.org/abs/2611.40630)|null|
 |**2026-12-02**|**GASA: A Structured Alignment Benchmark for Text-to-Audio Generation**|Yuan Zhang et.al.|[@2612.04530](http://arxiv.org/abs/2612.04530)|null|
 
-<p align=right>(<a href=#updated-on-20261205>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261206>back to top</a>)</p>
 
 ## Neural Rendering & Physics Simulation
 
@@ -6415,7 +6415,7 @@
 |**2026-12-03**|**ML-2DGS: Real-Time 2D Gaussian Image Fitting for Individual Targets via Learned Gradient Dynamics**|Simon Tibensky et.al.|[@2612.05695](http://arxiv.org/abs/2612.05695)|null|
 |**2026-12-03**|**Geometry-Aware Neural Rendering for High-Resolution Novel View Synthesis**|Jialiang Wang et.al.|[@2612.04927](http://arxiv.org/abs/2612.04927)|null|
 
-<p align=right>(<a href=#updated-on-20261205>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261206>back to top</a>)</p>
 
 ## Motion Authoring, Editing & Retargeting
 
@@ -6435,7 +6435,7 @@
 |**2026-10-28**|**Decompose, Don't Expand: Capability-Independent AI Systems by Construction**|Tejaswi Gowda et.al.|[@2610.38144](http://arxiv.org/abs/2610.38144)|null|
 |**2026-11-05**|**REACT: Towards Real-Time Completion of Skeletal Motion Signals**|P. de Clermont Gallerande et.al.|[@2611.08301](http://arxiv.org/abs/2611.08301)|null|
 
-<p align=right>(<a href=#updated-on-20261205>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261206>back to top</a>)</p>
 
 [contributors-shield]: https://img.shields.io/github/contributors/AlanSynn/arxiv-digest.svg?style=for-the-badge
 [contributors-url]: https://github.com/AlanSynn/arxiv-digest/graphs/contributors
