@@ -3,7 +3,7 @@
 [![Stargazers][stars-shield]][stars-url]
 [![Issues][issues-shield]][issues-url]
 
-## 📚 Updated on 2026.12.11
+## 📚 Updated on 2026.12.12
 
 <details>
   <summary>Table of Contents</summary>
@@ -592,7 +592,7 @@
 - 2026-12-09, **FORM-HOI: A Large-Scale 4D Dataset and Markerless Pipeline for Human-Object Interactions**, Daniel Zou et.al., Paper: [@2612.15683](http://arxiv.org/abs/2612.15683)
 > **Abstract:** Learning to reconstruct, forecast, and imitate human-object interactions (HOI) requires 4D data that records how both the person and the object move. Existing 4D HOI datasets, however, remain small, because they rely on markers, wearable sensors, or manual annotation. We introduce FORM-HOI, a large-scale 4D HOI dataset captured without markers or wearable sensors, with 43.6 hours of multiview stereo video of 50 subjects interacting with 96 everyday objects. An automatic pipeline annotates the recordings by fusing per-view predictions of vision foundation models into whole-body motion and metric 6-DoF object trajectories. Automated checks and a lightweight human review then flag failure segments without changing any pose. Against marker-based motion capture, the annotations reach centimeter-level accuracy. We further retarget the interactions onto a humanoid robot and learn loco-manipulation policies in physics simulation, yielding successful policy trajectories for every object. Training with FORM-HOI improves the cross-domain generalization of 4D HOI reconstruction and motion forecasting methods. It also makes humanoid policy learning substantially more reliable. Project page: https://nvidia-isaac.github.io/FORM-HOI/
 
-<p align=right>(<a href=#updated-on-20261211>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261212>back to top</a>)</p>
 
 ## Computational Design, Mechanism & Fabrication
 
@@ -681,7 +681,7 @@
 - 2026-12-10, **Soft impedance learning in musculoskeletal simulation enables versatile knee exoskeleton control**, Ilseung Park et.al., Paper: [@2612.16077](http://arxiv.org/abs/2612.16077)
 > **Abstract:** Knee exoskeletons can reduce user effort, but scaling assistance across changing walking speeds and terrains currently requires extensive human testing, data collection, and controller tuning. Here, we present a musculoskeletal simulation framework that pairs an adversarially learned human motion prior with hybrid soft impedance control to develop bilateral knee assistance across level ground, ramps, and stairs without human trials during training. Guided by the motion prior to preserve versatile, human-like gait, the policy optimizes simulated physiological and mechanical objectives to generate compact impedance commands that are distilled into a wearable controller driven solely by onboard sensors. In nine healthy adults walking on 15 degree treadmill ramps, assistance reduced positive biological knee work by 29.1% and lowered vastus medialis activity by 13.4% during ascent and 17.6% during descent, compared with walking without the exoskeleton. Outdoors, the deployed controller scaled extension torque with self-selected walking speed across terrains while preserving the assistance profiles learned in simulation. These findings establish a scalable pathway from computational design to adaptive knee exoskeleton control that delivers measurable human benefits and operates beyond controlled laboratory settings.
 
-<p align=right>(<a href=#updated-on-20261211>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261212>back to top</a>)</p>
 
 ## Sketch-based & Creative HCI Tools
 
@@ -832,7 +832,7 @@
 - 2026-12-10, **Descript: Creating and Composing Reusable Image-Based Palettes from Hand-Crafted Material**, Theo Jaunet et.al., Paper: [@2612.16453](http://arxiv.org/abs/2612.16453)
 > **Abstract:** Descript is an authoring environment for building reusable palettes of image-based marks and composing them into anchored glyphs that represent multidimensional data. Authors extract and refine these marks from hand-crafted material, such as sketches, paintings, and illustrations, and reuse them as editable, data-bound components, entering and revisiting this workflow through four authoring paths: material-, palette-, data-, or design-first. We report a formative study with five designers combining a guided task and an open-ended activity, alongside a gallery of their creations. Participants appropriated these authoring paths to support their design strategies, adapting visual vocabularies to express personal interpretations of their data, while encountering challenges in material preparation, composition, and scaling to larger datasets. We discuss implications for supporting flexible authoring, reuse across tools and projects, and the provenance of reused visual material.
 
-<p align=right>(<a href=#updated-on-20261211>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261212>back to top</a>)</p>
 
 ## Vision-Language & Action Models (VLA/VLM)
 
@@ -6437,7 +6437,7 @@
 - 2026-12-10, **GeoRefiner: Geometry-Conditioned Plug-and-Play Action Refinement for Vision-Language-Action Models**, Haijier Chen et.al., Paper: [@2612.16438](http://arxiv.org/abs/2612.16438)
 > **Abstract:** Vision-Language-Action (VLA) models have achieved notable progress in general-purpose robotic manipulation. However, their visual representations often lack explicit modeling and supervision of 3D spatial structure and geometric relations, which results in degraded performance under environmental perturbations and insufficient precision for contact-rich, fine-grained tasks. While recent geometry-aware VLA methods incorporate geometric information into policy learning, they are often tightly coupled to backbone-specific architectures and cannot be easily adapted to different base VLAs. To address this limitation, we introduce GeoRefiner, a geometry-conditioned plug-and-play framework for inference-time action refinement. It leverages task-relevant geometric features to predict residual action corrections and employs a staged training strategy that progressively establishes geometry-aware representations and enables lightweight adaptation to new systems. Extensive experiments across multiple benchmarks and diverse base VLA models demonstrate that GeoRefiner consistently improves performance and can be adapted across architectures with limited additional training.
 
-<p align=right>(<a href=#updated-on-20261211>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261212>back to top</a>)</p>
 
 ## World Models & Generative Video
 
@@ -9950,7 +9950,7 @@
 - 2026-12-09, **SuBitKV: Sub-Bit KV Cache Compression for Autoregressive Video Generation**, Bowen Lin et.al., Paper: [@2612.15740](http://arxiv.org/abs/2612.15740)
 > **Abstract:** Autoregressive video generation relies on a growing key-value (KV) cache to retain information from previous frames, which raises a memory challenge as video length increases. However, retaining the full KV cache at high precision becomes impractical under limited GPU memory. Discarding past states or reducing their precision saves memory but can compromise consistency in appearance, structure, and motion over time. To address this challenge, we introduce SuBitKV, a training-free KV cache compression framework that supports storage below one bit per original KV element. Its key idea is to preserve a low-memory approximation of the retained KV cache as a persistent base, then allocate additional bits across the KV cache within the memory budget to improve reconstruction fidelity. We construct this persistent base using residual vector quantization, which jointly represents the elements of each key or value vector with a small set of compact indices rather than storing each element separately. As the cache grows, SuBitKV reduces these extra bits to stay within budget while retaining the persistent base. Experiments on three video-generation and world-model backbones show a strong memory-quality trade-off. On WorldPlay AR-distilled Wan2.2-5B, SuBitKV achieves $21.42\times$ compression with near-BF16 VBench scores and reaches $30.09\times$ under tighter memory budgets. Code: https://github.com/linbowen0719-beep/SuBitKV
 
-<p align=right>(<a href=#updated-on-20261211>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261212>back to top</a>)</p>
 
 ## 3D Understanding: Reconstruction & Generation
 
@@ -11873,7 +11873,7 @@
 - 2026-12-09, **UDH: Uncertainty-driven Depth Hypotheses for Sparse-View Gaussian Splatting**, Harish N Sathishchandra et.al., Paper: [@2612.15805](http://arxiv.org/abs/2612.15805)
 > **Abstract:** Reconstructing accurate geometry with Gaussian Splatting from sparse views remains challenging: limited multi-view supervision allows floaters and misplaced Gaussians to explain the training images, trapping photometric loss in local minima. We introduce UDH, Uncertainty-driven Depth Hypotheses for Sparse-View Gaussian Splatting, which periodically generates and selects reliable target depths to guide geometric optimization. UDH learns per-Gaussian uncertainty from inconsistencies measured over nearby virtual-camera renderings, aggregating supervision across all training views. Central to escaping local minima are two uncertainty-guided randomized selection processes: sampling target pixels for depth update and selecting reliable splats to propose depth and normal hypotheses along their viewing rays. Experiments on Tanks and Temples and DTU datasets demonstrate improved surface reconstruction.
 
-<p align=right>(<a href=#updated-on-20261211>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261212>back to top</a>)</p>
 
 ## Embodied AI & Robot Learning
 
@@ -13212,7 +13212,7 @@
 - 2026-12-10, **ReasonGrasp: Grounded Vision-Language Reasoning for Constraint-Aware and Multi-Stage Task-Oriented Grasping**, Shayan Ahmadi et.al., Paper: [@2612.16436](http://arxiv.org/abs/2612.16436)
 > **Abstract:** Vision-Language Models (VLMs) offer advanced semantic reasoning for task-oriented robotic grasping but frequently fail in physical execution due to spatial and mechanical hallucinations. This paper introduces a hybrid reasoning framework that bridges high-level semantic logic with low-level geometric precision. The architecture operates across four sequential stages. First, a VLM evaluates scene feasibility and plans pre-grasp operations. Second, open-vocabulary segmentation models isolate the target and generate geometric grasp candidates. Third, the generated grasp candidates are overlaid on the scene image, grounding the second VLM's reasoning in physically instantiated grasp options and enabling it to select the most suitable candidate based on task requirements, safety constraints, and physical affordances. Finally, a convolutional neural network predicts the physical stability of the remaining candidates for stable execution. Evaluated on a custom 6-DOF Delta parallel robot platform across 88 offline instances and 124 independent physical trials, the framework achieves a 90% perception success rate and an 82% physical execution success rate on standard task-oriented grasping. In complex scenarios requiring constraint-aware reasoning and sequential pre-grasp operations, the system maintains perception success rates of 87.5% and 91.67%, respectively, alongside real-world grasp execution rates of 83.33% for constraint-aware reasoning grasping and 75.00% for pre-grasp operation grasping. By delegating spatial regression to dedicated geometric vision engines and grounding VLM reasoning in explicitly generated grasp candidates, the proposed architecture mitigates spatial hallucination while enabling task-aware grasp selection for autonomous physical manipulation.
 
-<p align=right>(<a href=#updated-on-20261211>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261212>back to top</a>)</p>
 
 ## Narrative & Long-form Audio
 
@@ -13323,7 +13323,7 @@
 - 2026-12-10, **AudioMixdown: Specialize with Multi-Reward RL, Then Distill into One Video-to-Audio Generative Model**, Sichen Zhu et.al., Paper: [@2612.16135](http://arxiv.org/abs/2612.16135)
 > **Abstract:** Reinforcement learning (RL) with reward models improves pretrained image and video generative models, but a general-purpose video-to-audio (V2A) generative model must serve various audio domains that may disagree on what to reward. Some rewards apply to only one audio domain. A shared reward can be valued in opposite directions in different domains. Domains also need different amounts of RL training. We introduce AudioMixdown, a post-training recipe built on this observation and the final video-to-audio model it produces. We train one expert per audio domain from the same pretrained weights, each with diffusion RL on its own mix of general and domain-specific rewards, and keep a checkpoint at its own step. We then distill the domain experts into a single student model by routed on-policy distillation: the student generates its own samples and, at every sampler timestep, matches the velocity of the expert for each sample's domain. In our experiments, the distilled model preserves most of the experts' gains in their domains, resulting in a unified model that improves on the base model in every expert's audio domain. We apply the proposed recipe to AudioX for sound effects, instrument music, and background music video-to-audio generation, exploring an effective recipe to keep RL affordable on the 2.2B-parameter model. The resulting AudioMixdown model improves on its base model on almost every metric in each input mode, including metrics never used as rewards, and outperforms PrismAudio, the prior RL-trained video-to-audio model, on most evaluation metrics.
 
-<p align=right>(<a href=#updated-on-20261211>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261212>back to top</a>)</p>
 
 ## Neural Rendering & Physics Simulation
 
@@ -13592,7 +13592,7 @@
 - 2026-12-10, **EPIC: Robust Self-Intersection Handling via Early Prevention in Neural Cloth Simulation**, Sinan Wang et.al., Paper: [@2612.16189](http://arxiv.org/abs/2612.16189)
 > **Abstract:** Self-intersections remain a major challenge in neural cloth simulation: a small crossing between cloth layers can grow into a tangle that persists for many frames. Existing methods provide weak corrections when crossings are small, yet separating the layers becomes ambiguous once a deep tangle forms. Classical simulators prevent crossings by responding to approaching layers, but a neural simulator can predict an intersecting state in a single step. Our insight is to bring this preventive principle into learning by addressing crossings while they are still shallow, when a small local correction can move the layers back to their original sides. We present EPIC, which combines a Minkowski-based loss that directly penalizes penetration between triangles with inserted, onset-targeted backpropagation through time (iBPTT), which propagates losses from early crossings through the preceding predictions to keep them from developing into persistent tangles. On the benchmark of SENC, a state-of-the-art self-supervised simulator, EPIC has about 40x fewer intersecting triangle pairs on a t-shirt and 10x fewer on a long skirt, and spends 8x fewer frames tangled on the long skirt. Its loss is 12-63x faster to evaluate than SENC's penetration-volume loss, and its predictions more closely match simulated ground truth.
 
-<p align=right>(<a href=#updated-on-20261211>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261212>back to top</a>)</p>
 
 ## Motion Authoring, Editing & Retargeting
 
@@ -13625,7 +13625,7 @@
 - 2026-12-05, **D-CMEG: Learning Deformable Cross-Modal Emotion Graphs for Talking Head Emotion Editing**, Haijie Yang et.al., Paper: [@2612.08696](http://arxiv.org/abs/2612.08696)
 > **Abstract:** Talking head emotion editing aims to modify facial expressions toward a desired emotion while preserving the speaker's identity and speech-driven articulation. Existing cross-modal approaches lack explicit geometric organization of emotion categories and intensity levels, limiting the distinctiveness and graded control of facial expressions. We propose D-CMEG, a framework that learns deformable cross-modal emotion graphs for talking head emotion editing. Coupled audio and visual graphs represent emotion categories and intensity levels as learnable nodes, with node differences encoding transitions between emotional states. Their geometry adapts through category-specific directions and nonuniform intensity intervals, while a cross-modal mapping translates audio feature transitions into facial expression transitions. The resulting graph-based transformations guide expression prediction, connecting the learned emotion geometry to video generation. This formulation organizes pairwise emotion transformations within a shared structure while accommodating modality-specific variations, supporting more discriminative emotion editing and finer control over expression intensity. Extensive experiments on the MEAD and CREMA-D datasets demonstrate that D-CMEG improves emotion accuracy by 15.22% and 44.93%, respectively, over state-of-the-art methods.
 
-<p align=right>(<a href=#updated-on-20261211>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261212>back to top</a>)</p>
 
 [contributors-shield]: https://img.shields.io/github/contributors/AlanSynn/arxiv-digest.svg?style=for-the-badge
 [contributors-url]: https://github.com/AlanSynn/arxiv-digest/graphs/contributors

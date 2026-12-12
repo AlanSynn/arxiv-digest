@@ -3,21 +3,21 @@
 [![Stargazers][stars-shield]][stars-url]
 [![Issues][issues-shield]][issues-url]
 
-## 📚 Updated on 2026.12.11
+## 📚 Updated on 2026.12.12
 
 <details open>
-<summary>📑 Table of Contents — 2026-12-11</summary>
+<summary>📑 Table of Contents — 2026-12-12</summary>
 
 **By category**
 - [Character Motion Synthesis & Animation](#character-motion-synthesis--animation) (35)
 - [Vision-Language & Action Models (VLA/VLM)](#vision-language--action-models-vlavlm) (34)
 - [World Models & Generative Video](#world-models--generative-video) (33)
-- [Computational Design, Mechanism & Fabrication](#computational-design-mechanism--fabrication) (3)
+- [Computational Design, Mechanism & Fabrication](#computational-design-mechanism--fabrication) (2)
 - [Sketch-based & Creative HCI Tools](#sketch-based--creative-hci-tools) (4)
 - [3D Understanding: Reconstruction & Generation](#3d-understanding-reconstruction--generation) (23)
 - [Embodied AI & Robot Learning](#embodied-ai--robot-learning) (30)
-- [Neural Rendering & Physics Simulation](#neural-rendering--physics-simulation) (20)
-- [Narrative & Long-form Audio](#narrative--long-form-audio) (4)
+- [Neural Rendering & Physics Simulation](#neural-rendering--physics-simulation) (19)
+- [Narrative & Long-form Audio](#narrative--long-form-audio) (3)
 
 </details>
 
@@ -63,7 +63,7 @@
 |**2026-12-02**|**Test-Time Self-Supervised Learning for Motion Diffusion from Occluded Videos**|Zihao Wu et.al.|[@2612.03722](http://arxiv.org/abs/2612.03722)|null|
 |**2026-12-02**|**UnboundRun: Real-Time Endless Parkour Worlds with 3D Visibility-Guided Memory**|Xiyao Deng et.al.|[@2612.02942](http://arxiv.org/abs/2612.02942)|null|
 
-<p align=right>(<a href=#updated-on-20261211>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261212>back to top</a>)</p>
 
 ## Vision-Language & Action Models (VLA/VLM)
 
@@ -104,7 +104,7 @@
 |**2026-12-10**|**FocalRoute: Where to Focus, What to Preserve for Visual Token Compression in Vision-Language-Action Models**|Shenli Zheng et.al.|[@2612.16444](http://arxiv.org/abs/2612.16444)|null|
 |**2026-12-10**|**GeoRefiner: Geometry-Conditioned Plug-and-Play Action Refinement for Vision-Language-Action Models**|Haijier Chen et.al.|[@2612.16438](http://arxiv.org/abs/2612.16438)|null|
 
-<p align=right>(<a href=#updated-on-20261211>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261212>back to top</a>)</p>
 
 ## World Models & Generative Video
 
@@ -144,7 +144,7 @@
 |**2026-12-09**|**FAWN: Future-Aligned World-Model Navigation**|Shunmei Dong et.al.|[@2612.14854](http://arxiv.org/abs/2612.14854)|null|
 |**2026-12-09**|**PAD-WAM: Predict As Needed in World Action Model**|Jun Sun et.al.|[@2612.14844](http://arxiv.org/abs/2612.14844)|null|
 
-<p align=right>(<a href=#updated-on-20261211>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261212>back to top</a>)</p>
 
 ## Computational Design, Mechanism & Fabrication
 
@@ -154,7 +154,7 @@
 |**2026-12-07**|**TaskPart: Downstream-Oriented Part Decomposition of 3D Assets**|Jiahao Chang et.al.|[@2612.11164](http://arxiv.org/abs/2612.11164)|null|
 |**2026-11-27**|**Computational Design of Customized Tendon-Driven Origami End-Effectors for Enveloping Grasp**|Zizhuo Wang et.al.|[@2611.37275](http://arxiv.org/abs/2611.37275)|null|
 
-<p align=right>(<a href=#updated-on-20261211>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261212>back to top</a>)</p>
 
 ## Sketch-based & Creative HCI Tools
 
@@ -165,7 +165,7 @@
 |**2026-12-05**|**CultureLens: Steerable Human-AI Video Storytelling with Cultural Transcreation Strategies**|Xiangze Meng et.al.|[@2612.08975](http://arxiv.org/abs/2612.08975)|null|
 |**2026-11-28**|**Passive Mechanical Interfaces for Movement-Based Interaction**|Jiawen Yao et.al.|[@2611.38380](http://arxiv.org/abs/2611.38380)|null|
 
-<p align=right>(<a href=#updated-on-20261211>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261212>back to top</a>)</p>
 
 ## 3D Understanding: Reconstruction & Generation
 
@@ -195,7 +195,7 @@
 |**2026-12-08**|**C-WARP: Confidence-Aware World-Action-Reward Prediction for Long-Range Visual Servoing on Nonholonomic Robots**|Sumin Hu et.al.|[@2612.13812](http://arxiv.org/abs/2612.13812)|null|
 |**2026-12-08**|**Sample&Fuse: Enhancing Feed-Forward 3D Gaussian Splatting Renders with Per-Ray Depth Distributions**|Aaron Olender et.al.|[@2612.13496](http://arxiv.org/abs/2612.13496)|null|
 
-<p align=right>(<a href=#updated-on-20261211>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261212>back to top</a>)</p>
 
 ## Embodied AI & Robot Learning
 
@@ -232,7 +232,7 @@
 |**2026-12-06**|**ActuatorTwin: Physics-Guided Actuator Modeling for Sim-to-Real Transfer and Diagnosis**|Chun Yuan et.al.|[@2612.10060](http://arxiv.org/abs/2612.10060)|null|
 |**2026-12-06**|**Pinpointing Targets Beyond Line of Sight: Zero-Shot Wi-Fi Grounding for VLM Navigation**|Lihao Wang et.al.|[@2612.09771](http://arxiv.org/abs/2612.09771)|null|
 
-<p align=right>(<a href=#updated-on-20261211>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261212>back to top</a>)</p>
 
 ## Neural Rendering & Physics Simulation
 
@@ -259,7 +259,7 @@
 |**2026-11-28**|**Beyond Optical Models: Wave-Aware Gaussian Splatting with Two-Bounce Transport for RF Relighting**|Hailiang Lu et.al.|[@2611.38587](http://arxiv.org/abs/2611.38587)|null|
 |**2026-11-27**|**Intrinsic Layers: Unifying Amodal Layering and Intrinsic Decomposition for Object Editing and Cross-Scene Reinsertion**|Rui Chen et.al.|[@2611.37846](http://arxiv.org/abs/2611.37846)|null|
 
-<p align=right>(<a href=#updated-on-20261211>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261212>back to top</a>)</p>
 
 ## Narrative & Long-form Audio
 
@@ -270,7 +270,7 @@
 |**2026-11-30**|**V2SA-Bench: A Source-Aware Benchmark for Video-to-Spatial Audio Generation**|Saksham Singh Kushwaha et.al.|[@2611.40630](http://arxiv.org/abs/2611.40630)|null|
 |**2026-11-27**|**SplatSound: Synchronized Audio-Visual Scenes with 3D Gaussian Splatting**|Ellie L. Zhang et.al.|[@2612.08116](http://arxiv.org/abs/2612.08116)|null|
 
-<p align=right>(<a href=#updated-on-20261211>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261212>back to top</a>)</p>
 
 [contributors-shield]: https://img.shields.io/github/contributors/AlanSynn/arxiv-digest.svg?style=for-the-badge
 [contributors-url]: https://github.com/AlanSynn/arxiv-digest/graphs/contributors

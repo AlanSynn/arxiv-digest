@@ -179,6 +179,3 @@
 | 2026-11-29 | **JADE: Translucency Needs a Medium -- Editable Subsurface Scattering on Radiant Foam** | Neural Rendering & Physics Simulation | 0.67 | relightable | [@2611.39801](http://arxiv.org/abs/2611.39801) | null |
 | 2026-11-28 | **Beyond Optical Models: Wave-Aware Gaussian Splatting with Two-Bounce Transport for RF Relighting** | Neural Rendering & Physics Simulation | 0.67 | relightable | [@2611.38587](http://arxiv.org/abs/2611.38587) | null |
 | 2026-11-28 | **Passive Mechanical Interfaces for Movement-Based Interaction** | Sketch-based & Creative HCI Tools | 0.33 | design tool | [@2611.38380](http://arxiv.org/abs/2611.38380) | null |
-| 2026-11-27 | **Computational Design of Customized Tendon-Driven Origami End-Effectors for Enveloping Grasp** | Computational Design, Mechanism & Fabrication | 0.67 | computational design | [@2611.37275](http://arxiv.org/abs/2611.37275) | null |
-| 2026-11-27 | **Intrinsic Layers: Unifying Amodal Layering and Intrinsic Decomposition for Object Editing and Cross-Scene Reinsertion** | Neural Rendering & Physics Simulation | 0.33 | inverse rendering | [@2611.37846](http://arxiv.org/abs/2611.37846) | null |
-| 2026-11-27 | **SplatSound: Synchronized Audio-Visual Scenes with 3D Gaussian Splatting** | Narrative & Long-form Audio | 0.25 | audio generation | [@2612.08116](http://arxiv.org/abs/2612.08116) | null |

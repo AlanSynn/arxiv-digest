@@ -3,7 +3,7 @@
 [![Stargazers][stars-shield]][stars-url]
 [![Issues][issues-shield]][issues-url]
 
-## 📚 Updated on 2026.12.11
+## 📚 Updated on 2026.12.12
 
 <details>
   <summary>Table of Contents</summary>
@@ -93,7 +93,7 @@
 - 2026-12-02, **UnboundRun: Real-Time Endless Parkour Worlds with 3D Visibility-Guided Memory**, Xiyao Deng et.al., Paper: [@2612.02942](http://arxiv.org/abs/2612.02942)
 > **Abstract:** Playable generative worlds must preserve the appearance of previously rendered surfaces across long-horizon revisits during real-time exploration -- a capability we call interactive appearance persistence. Evaluating this capability under real-time interaction requires trajectories that combine rapid, controllable actions with nonlinear motion and long intervals between visits. Benchmarks based on passive video, short rollouts, or gradual camera motion capture only part of this setting. To generate these conditions reproducibly, we construct a procedural parkour environment that lets us vary scene layouts, control routes, and replay them with exact geometry. We use it to build Parkour-Revisit for geometry-aligned evaluation and UnboundRun-Pairs for synchronized whitebox-RGB supervision. We address this task with UnboundRun, a real-time world model that combines agent-guided course extension with a two-step causal renderer conditioned on whitebox observations and a style frame. Its training-free 3D visibility-guided memory uses exact engine geometry to retrieve historical key-value entries according to occlusion-aware surface visibility and restricts attention within those entries to tokens corresponding to currently visible surfaces. On Parkour-Revisit, UnboundRun reduces revisit LPIPS from 0.380 with FIFO-19 to 0.314 with the renderer and active-history budget held fixed. The full pipeline achieves 40 FPS at 832x480 on three GPUs.
 
-<p align=right>(<a href=#updated-on-20261211>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261212>back to top</a>)</p>
 
 ## Vision-Language & Action Models (VLA/VLM)
 
@@ -166,7 +166,7 @@
 - 2026-12-10, **GeoRefiner: Geometry-Conditioned Plug-and-Play Action Refinement for Vision-Language-Action Models**, Haijier Chen et.al., Paper: [@2612.16438](http://arxiv.org/abs/2612.16438)
 > **Abstract:** Vision-Language-Action (VLA) models have achieved notable progress in general-purpose robotic manipulation. However, their visual representations often lack explicit modeling and supervision of 3D spatial structure and geometric relations, which results in degraded performance under environmental perturbations and insufficient precision for contact-rich, fine-grained tasks. While recent geometry-aware VLA methods incorporate geometric information into policy learning, they are often tightly coupled to backbone-specific architectures and cannot be easily adapted to different base VLAs. To address this limitation, we introduce GeoRefiner, a geometry-conditioned plug-and-play framework for inference-time action refinement. It leverages task-relevant geometric features to predict residual action corrections and employs a staged training strategy that progressively establishes geometry-aware representations and enables lightweight adaptation to new systems. Extensive experiments across multiple benchmarks and diverse base VLA models demonstrate that GeoRefiner consistently improves performance and can be adapted across architectures with limited additional training.
 
-<p align=right>(<a href=#updated-on-20261211>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261212>back to top</a>)</p>
 
 ## World Models & Generative Video
 
@@ -237,7 +237,7 @@
 - 2026-12-09, **PAD-WAM: Predict As Needed in World Action Model**, Jun Sun et.al., Paper: [@2612.14844](http://arxiv.org/abs/2612.14844)
 > **Abstract:** In World-Action Models (WAMs), action generation is typically coupled with future prediction. However, it remains unclear whether every prediction benefits action generation. Future generation, especially future video generation, is computationally expensive and can introduce misleading information into control when prediction accuracy is limited. More essentially, if a policy can selectively invoke predictions when they are most informative, much like human decision-making, it is more likely to capture task-relevant information while avoiding unnecessary computation. To this end, we introduce Predict As Needed (PAD), which jointly learns when to predict and how to act within a shared WAM. A lightweight gating module uses current-state features to route between a frozen predictive branch and a direct branch equipped with trainable visual and action adapters, prior to future or action denoising. The gate and adapters are trained from shared returns on mixed-policy trajectories, with online action distillation from the predictive branch supporting direct control. On LIBERO-Plus, PAD achieves 73.7% success versus 68.4% for always-predict Fast-WAM-IDM, only invoking prediction on 58.9% of executed action chunks, leading to a 1.35x inference speedup over Fast-WAM-IDM. Across two long-horizon real-world precise manipulation tasks, PAD achieves 46.7% average success including unseen tests, exceeding Fast-WAM-IDM by 32.3 percentage points. These results support jointly adapting prediction allocation and direct control for efficient, robust manipulation.
 
-<p align=right>(<a href=#updated-on-20261211>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261212>back to top</a>)</p>
 
 ## Computational Design, Mechanism & Fabrication
 
@@ -248,7 +248,7 @@
 - 2026-11-27, **Computational Design of Customized Tendon-Driven Origami End-Effectors for Enveloping Grasp**, Zizhuo Wang et.al., Paper: [@2611.37275](http://arxiv.org/abs/2611.37275)
 > **Abstract:** Robotic grasping is key to daily and industrial manipulation. Object-specific grippers can exploit known geometry to improve reliability while reducing control complexity. Origami-inspired designs are well suited to these applications because their crease patterns enable predictable, programmable shape transformations. Yet mapping a target object to a deployable origami gripper remains challenging: the origami structure must fit the object, satisfy foldability and fabrication constraints, and support compact actuation. We present an integrated computational design and fabrication pipeline for customized, tendon-driven origami end-effectors for enveloping grasp. Given a target mesh, our method uses reinforcement learning in simulation to automatically design an axisymmetric enveloping gripper and generate its crease pattern. We fabricate the resulting structure using laminated sheets and integrate it with a compact single-motor tendon actuation module. Experiments on YCB objects demonstrate a 100% target-object grasp success rate and quasi-static maximum holding forces of 29.50 to 130.13 N (16.7 to 83.2 times the gripper's weight) across the four target objects. These results validate the feasibility and effectiveness of the proposed computational design, fabrication, and actuation pipeline for customized origami grippers.
 
-<p align=right>(<a href=#updated-on-20261211>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261212>back to top</a>)</p>
 
 ## Sketch-based & Creative HCI Tools
 
@@ -261,7 +261,7 @@
 - 2026-11-28, **Passive Mechanical Interfaces for Movement-Based Interaction**, Jiawen Yao et.al., Paper: [@2611.38380](http://arxiv.org/abs/2611.38380)
 > **Abstract:** Recent research in personal fabrication has enabled the creation of passive interactive materials; however, these works predominantly focus on contact-based input, such as pressing, bending, or twisting. We introduce our work, a mechanical construction strategy that extends this capability to inertial motion, enabling passive objects to sense and respond to movements like shaking, swinging, and tilting without external power. By embedding mass within 3D-printed constraints, our work provides a modular system for responding to instantaneous, continuous, and state-based motions. To make these mechanisms customizable and accessible, we developed a parametric design tool that allows users to define desired motion behaviors and tune the underlying geometric parameters to generate corresponding inertial motion-enabled 3D models. Finally, we demonstrate our approach through a range of electronics-free inertia-based interactive applications, from adding the affordance of everyday objects to supporting embodied activities.
 
-<p align=right>(<a href=#updated-on-20261211>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261212>back to top</a>)</p>
 
 ## 3D Understanding: Reconstruction & Generation
 
@@ -312,7 +312,7 @@
 - 2026-12-08, **Sample&Fuse: Enhancing Feed-Forward 3D Gaussian Splatting Renders with Per-Ray Depth Distributions**, Aaron Olender et.al., Paper: [@2612.13496](http://arxiv.org/abs/2612.13496)
 > **Abstract:** Feed-forward 3D Gaussian Splatting (3DGS) reconstructs a scene from a few input images in a single pass, but its novel-view renders often lack fine details that the nearby input views clearly capture. Many render enhancers rely on generative priors that are prone to hallucinations, and those that use the input views locate details by image matching or near a single depth per pixel, which can be unreliable where the reconstruction is inaccurate. Our key insight is that even there, the Gaussians tell us where to look in the input views: along each target ray, their compositing weights define a distribution over candidate depths that carries more information than any single depth. Building on this, we introduce Sample&Fuse, a single-pass, feed-forward enhancer that (1) samples the input views at several depths drawn from this distribution and (2) learns, for each target pixel, how to fuse the sampled colors with the render. Sample&Fuse achieves the highest PSNR among evaluated enhancers on the same renders. A single network trained on renders from one feed-forward model improves unseen backbones without retraining, reducing LPIPS by 38% on average at six input views. It transfers zero-shot to new datasets and 4K renders.
 
-<p align=right>(<a href=#updated-on-20261211>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261212>back to top</a>)</p>
 
 ## Embodied AI & Robot Learning
 
@@ -377,7 +377,7 @@
 - 2026-12-06, **Pinpointing Targets Beyond Line of Sight: Zero-Shot Wi-Fi Grounding for VLM Navigation**, Lihao Wang et.al., Paper: [@2612.09771](http://arxiv.org/abs/2612.09771)
 > **Abstract:** Robots that search for an object with a camera can explore where it is likely to be, but they find the target only once it comes into view and cannot tell it from other objects of its kind. Many target devices already emit wireless signals (such as Wi-Fi and BLE), which pass through walls and could tell the robot where to search and which object is the target. However, existing wireless navigation methods rely on policies trained in simulation, which face a sim-to-real gap, are tied to one kind of robot and its sensors, and stop near the signal's source without identifying the target. Zero-shot navigation with pre-trained vision-language models (VLMs) needs no such training and recognizes the objects in view, but a VLM is not trained to understand wireless signals. We propose WiLingo-Nav, which lets a VLM use them zero-shot by grounding Wi-Fi for the model in space, in language and in action. The robot's belief about the device's position, which can lie beyond the space it has explored, is registered in one frame with what its camera has observed. The model is told in words how far this belief can be trusted, and it acts through tools that a planner executes, including active Wi-Fi tools that measure or verify a position. On 1009 tasks in simulated homes, adding Wi-Fi raises the rate at which the same VLM reaches and identifies the target from 16.4% to 55.7%, and it reaches the target in 64.2% of the tasks, against 50.2% for a trained Wi-Fi policy. WiLingo-Nav also succeeds in four trials on a real TurtleBot 4.
 
-<p align=right>(<a href=#updated-on-20261211>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261212>back to top</a>)</p>
 
 ## Neural Rendering & Physics Simulation
 
@@ -422,7 +422,7 @@
 - 2026-11-27, **Intrinsic Layers: Unifying Amodal Layering and Intrinsic Decomposition for Object Editing and Cross-Scene Reinsertion**, Rui Chen et.al., Paper: [@2611.37846](http://arxiv.org/abs/2611.37846)
 > **Abstract:** Extracting editable object assets from a single image requires completing occluded regions, disentangling intrinsic properties, and removing object-induced background effects. Existing layering methods retain environment-dependent appearance, while inverse rendering typically estimates visible-surface attributes without completing occluded object regions. To address these limitations, we introduce IntrinsicPairs, a Blender-rendered dataset pairing object-present and object-absent scenes with amodal intrinsic annotations. We propose IntrinsicLayers, a shared diffusion Transformer with material query conditioning that jointly recovers foreground, background, and complete intrinsic layers, including attributes of occluded object regions. The companion IntrinsicInsert model synthesizes edited assets in target backgrounds and is frozen to provide insertion-response supervision during extraction training. It handles transparent and emissive object interactions without explicit target-scene geometry or lighting, which conventional rendering of 2.5D assets typically requires. Experiments demonstrate physically plausible amodal foreground completion, object removal, and intrinsic decomposition for material editing and cross-scene reinsertion.   Project page: https://cr-1201.github.io/IntrinsicLayers/
 
-<p align=right>(<a href=#updated-on-20261211>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261212>back to top</a>)</p>
 
 ## Narrative & Long-form Audio
 
@@ -435,7 +435,7 @@
 - 2026-11-27, **SplatSound: Synchronized Audio-Visual Scenes with 3D Gaussian Splatting**, Ellie L. Zhang et.al., Paper: [@2612.08116](http://arxiv.org/abs/2612.08116)
 > **Abstract:** 3D Gaussian Splatting (3DGS) reconstructs photorealistic scenes from ordinary video but does not provide spatial audio. Rendering moving sound sources in reconstructed environments requires synchronized audio-visual motion, Doppler shifts, spatial cues, and geometry-dependent sound propagation. Existing methods have relied on methods such as learned acoustic representations, mesh-based approaches, and spatial audio generation in Gaussian scenes, but have not directly used reconstructed Gaussian splats as acoustic geometry for path-based sound propagation to a freely-positioned listener. We present SplatSound, an automated video-to-audio-visual pipeline that transforms a single video captured by a phone, drone, or camera into synchronized first-person and observer-view videos with binaural audio of moving sound sources. The system derives acoustic geometry directly from Gaussian splats without requiring scene-specific audio recordings or manual acoustic modeling. A pilot evaluation on a synthetic scene and a phone-captured park scene assesses analytical accuracy, acoustic occlusion, audio-visual consistency, and computational performance. Rendered Doppler shifts closely match analytical predictions, with a median error of at most 0.1 cents. A visually opaque canopy produces 0.5-1.4 dB of attenuation, compared with approximately 20 dB behind a solid wall. Visual and acoustic occlusion agree in 92 of 98 frames, and new source trajectories render in seconds on a laptop CPU. These results demonstrate the feasibility of directly reusing video-reconstructed Gaussian splats as acoustic geometry for the automated generation of immersive audio-visual content.
 
-<p align=right>(<a href=#updated-on-20261211>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261212>back to top</a>)</p>
 
 [contributors-shield]: https://img.shields.io/github/contributors/AlanSynn/arxiv-digest.svg?style=for-the-badge
 [contributors-url]: https://github.com/AlanSynn/arxiv-digest/graphs/contributors

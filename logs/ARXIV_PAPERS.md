@@ -3,21 +3,21 @@
 [![Stargazers][stars-shield]][stars-url]
 [![Issues][issues-shield]][issues-url]
 
-## 📚 Updated on 2026.12.11
+## 📚 Updated on 2026.12.12
 
 <details open>
-<summary>📑 Table of Contents — 2026-12-11</summary>
+<summary>📑 Table of Contents — 2026-12-12</summary>
 
 **By category**
 - [Character Motion Synthesis & Animation](#character-motion-synthesis--animation) (35)
 - [Vision-Language & Action Models (VLA/VLM)](#vision-language--action-models-vlavlm) (34)
 - [World Models & Generative Video](#world-models--generative-video) (33)
-- [Computational Design, Mechanism & Fabrication](#computational-design-mechanism--fabrication) (3)
+- [Computational Design, Mechanism & Fabrication](#computational-design-mechanism--fabrication) (2)
 - [Sketch-based & Creative HCI Tools](#sketch-based--creative-hci-tools) (4)
 - [3D Understanding: Reconstruction & Generation](#3d-understanding-reconstruction--generation) (23)
 - [Embodied AI & Robot Learning](#embodied-ai--robot-learning) (30)
-- [Neural Rendering & Physics Simulation](#neural-rendering--physics-simulation) (20)
-- [Narrative & Long-form Audio](#narrative--long-form-audio) (4)
+- [Neural Rendering & Physics Simulation](#neural-rendering--physics-simulation) (19)
+- [Narrative & Long-form Audio](#narrative--long-form-audio) (3)
 
 </details>
 
@@ -312,7 +312,7 @@
 |**2026-12-09**|**EgoStage: Scene-Grounded Egocentric Video and 3D Hand Motion Generation**|Bikram Boote et.al.|[@2612.15791](http://arxiv.org/abs/2612.15791)|null|
 |**2026-12-09**|**FORM-HOI: A Large-Scale 4D Dataset and Markerless Pipeline for Human-Object Interactions**|Daniel Zou et.al.|[@2612.15683](http://arxiv.org/abs/2612.15683)|null|
 
-<p align=right>(<a href=#updated-on-20261211>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261212>back to top</a>)</p>
 
 ## Computational Design, Mechanism & Fabrication
 
@@ -361,7 +361,7 @@
 |**2026-12-07**|**TaskPart: Downstream-Oriented Part Decomposition of 3D Assets**|Jiahao Chang et.al.|[@2612.11164](http://arxiv.org/abs/2612.11164)|null|
 |**2026-12-10**|**Soft impedance learning in musculoskeletal simulation enables versatile knee exoskeleton control**|Ilseung Park et.al.|[@2612.16077](http://arxiv.org/abs/2612.16077)|null|
 
-<p align=right>(<a href=#updated-on-20261211>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261212>back to top</a>)</p>
 
 ## Sketch-based & Creative HCI Tools
 
@@ -441,7 +441,7 @@
 |**2026-12-09**|**Spatial++: Investigations in Embodied Interaction Configurations for Co-Creating with Real-Time Generative AI**|Summer Chao et.al.|[@2612.15248](http://arxiv.org/abs/2612.15248)|null|
 |**2026-12-10**|**Descript: Creating and Composing Reusable Image-Based Palettes from Hand-Crafted Material**|Theo Jaunet et.al.|[@2612.16453](http://arxiv.org/abs/2612.16453)|null|
 
-<p align=right>(<a href=#updated-on-20261211>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261212>back to top</a>)</p>
 
 ## Vision-Language & Action Models (VLA/VLM)
 
@@ -3248,7 +3248,7 @@
 |**2026-12-10**|**FocalRoute: Where to Focus, What to Preserve for Visual Token Compression in Vision-Language-Action Models**|Shenli Zheng et.al.|[@2612.16444](http://arxiv.org/abs/2612.16444)|null|
 |**2026-12-10**|**GeoRefiner: Geometry-Conditioned Plug-and-Play Action Refinement for Vision-Language-Action Models**|Haijier Chen et.al.|[@2612.16438](http://arxiv.org/abs/2612.16438)|null|
 
-<p align=right>(<a href=#updated-on-20261211>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261212>back to top</a>)</p>
 
 ## World Models & Generative Video
 
@@ -5009,7 +5009,7 @@
 |**2026-12-09**|**EgoStage: Scene-Grounded Egocentric Video and 3D Hand Motion Generation**|Bikram Boote et.al.|[@2612.15791](http://arxiv.org/abs/2612.15791)|null|
 |**2026-12-09**|**SuBitKV: Sub-Bit KV Cache Compression for Autoregressive Video Generation**|Bowen Lin et.al.|[@2612.15740](http://arxiv.org/abs/2612.15740)|null|
 
-<p align=right>(<a href=#updated-on-20261211>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261212>back to top</a>)</p>
 
 ## 3D Understanding: Reconstruction & Generation
 
@@ -5975,7 +5975,7 @@
 |**2026-12-10**|**Film2World: Reconstructing Worlds from Edited Films through Semantic and Geometric Reasoning**|Yijiang Liu et.al.|[@2612.16144](http://arxiv.org/abs/2612.16144)|null|
 |**2026-12-09**|**UDH: Uncertainty-driven Depth Hypotheses for Sparse-View Gaussian Splatting**|Harish N Sathishchandra et.al.|[@2612.15805](http://arxiv.org/abs/2612.15805)|null|
 
-<p align=right>(<a href=#updated-on-20261211>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261212>back to top</a>)</p>
 
 ## Embodied AI & Robot Learning
 
@@ -6649,7 +6649,7 @@
 |**2026-12-10**|**Brain-VPA: A Unified Eight-Part Cortico-Cerebellar Architecture for Multi-Rate Embodied Control**|Yeonseok Lee et.al.|[@2612.16461](http://arxiv.org/abs/2612.16461)|null|
 |**2026-12-10**|**ReasonGrasp: Grounded Vision-Language Reasoning for Constraint-Aware and Multi-Stage Task-Oriented Grasping**|Shayan Ahmadi et.al.|[@2612.16436](http://arxiv.org/abs/2612.16436)|null|
 
-<p align=right>(<a href=#updated-on-20261211>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261212>back to top</a>)</p>
 
 ## Narrative & Long-form Audio
 
@@ -6709,7 +6709,7 @@
 |**2026-11-27**|**SplatSound: Synchronized Audio-Visual Scenes with 3D Gaussian Splatting**|Ellie L. Zhang et.al.|[@2612.08116](http://arxiv.org/abs/2612.08116)|null|
 |**2026-12-10**|**AudioMixdown: Specialize with Multi-Reward RL, Then Distill into One Video-to-Audio Generative Model**|Sichen Zhu et.al.|[@2612.16135](http://arxiv.org/abs/2612.16135)|null|
 
-<p align=right>(<a href=#updated-on-20261211>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261212>back to top</a>)</p>
 
 ## Neural Rendering & Physics Simulation
 
@@ -6848,7 +6848,7 @@
 |**2026-12-10**|**SAR-2DGS: Resolution-Decoupled 2D Gaussian Surfel Splatting for Explicit 3D Surface Reconstruction from Multi-View SAR Images**|Hanhong Xu et.al.|[@2612.16324](http://arxiv.org/abs/2612.16324)|null|
 |**2026-12-10**|**EPIC: Robust Self-Intersection Handling via Early Prevention in Neural Cloth Simulation**|Sinan Wang et.al.|[@2612.16189](http://arxiv.org/abs/2612.16189)|null|
 
-<p align=right>(<a href=#updated-on-20261211>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261212>back to top</a>)</p>
 
 ## Motion Authoring, Editing & Retargeting
 
@@ -6869,7 +6869,7 @@
 |**2026-11-05**|**REACT: Towards Real-Time Completion of Skeletal Motion Signals**|P. de Clermont Gallerande et.al.|[@2611.08301](http://arxiv.org/abs/2611.08301)|null|
 |**2026-12-05**|**D-CMEG: Learning Deformable Cross-Modal Emotion Graphs for Talking Head Emotion Editing**|Haijie Yang et.al.|[@2612.08696](http://arxiv.org/abs/2612.08696)|null|
 
-<p align=right>(<a href=#updated-on-20261211>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261212>back to top</a>)</p>
 
 [contributors-shield]: https://img.shields.io/github/contributors/AlanSynn/arxiv-digest.svg?style=for-the-badge
 [contributors-url]: https://github.com/AlanSynn/arxiv-digest/graphs/contributors
