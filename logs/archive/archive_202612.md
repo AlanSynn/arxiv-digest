@@ -1,6 +1,6 @@
 # 📚 Archived Papers
 
-*Last updated: 2026-12-12*
+*Last updated: 2026-12-13*
 
 ## 📋 Table of Contents
 

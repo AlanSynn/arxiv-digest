@@ -177,5 +177,3 @@
 | 2026-11-30 | **Echo4DMesh: Temporally Consistent 4D Cardiac Mesh Reconstruction from Sparse Echocardiography** | Neural Rendering & Physics Simulation | 0.50 | differentiable rendering | [@2611.41753](http://arxiv.org/abs/2611.41753) | null |
 | 2026-11-30 | **V2SA-Bench: A Source-Aware Benchmark for Video-to-Spatial Audio Generation** | Narrative & Long-form Audio | 0.50 | audio generation | [@2611.40630](http://arxiv.org/abs/2611.40630) | null |
 | 2026-11-29 | **JADE: Translucency Needs a Medium -- Editable Subsurface Scattering on Radiant Foam** | Neural Rendering & Physics Simulation | 0.67 | relightable | [@2611.39801](http://arxiv.org/abs/2611.39801) | null |
-| 2026-11-28 | **Beyond Optical Models: Wave-Aware Gaussian Splatting with Two-Bounce Transport for RF Relighting** | Neural Rendering & Physics Simulation | 0.67 | relightable | [@2611.38587](http://arxiv.org/abs/2611.38587) | null |
-| 2026-11-28 | **Passive Mechanical Interfaces for Movement-Based Interaction** | Sketch-based & Creative HCI Tools | 0.33 | design tool | [@2611.38380](http://arxiv.org/abs/2611.38380) | null |
