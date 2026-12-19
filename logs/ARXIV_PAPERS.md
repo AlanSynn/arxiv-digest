@@ -3,10 +3,10 @@
 [![Stargazers][stars-shield]][stars-url]
 [![Issues][issues-shield]][issues-url]
 
-## 📚 Updated on 2026.12.18
+## 📚 Updated on 2026.12.19
 
 <details open>
-<summary>📑 Table of Contents — 2026-12-18</summary>
+<summary>📑 Table of Contents — 2026-12-19</summary>
 
 **By category**
 - [Motion Authoring, Editing & Retargeting](#motion-authoring-editing--retargeting) (3)
@@ -17,7 +17,7 @@
 - [Sketch-based & Creative HCI Tools](#sketch-based--creative-hci-tools) (6)
 - [3D Understanding: Reconstruction & Generation](#3d-understanding-reconstruction--generation) (28)
 - [Embodied AI & Robot Learning](#embodied-ai--robot-learning) (30)
-- [Neural Rendering & Physics Simulation](#neural-rendering--physics-simulation) (20)
+- [Neural Rendering & Physics Simulation](#neural-rendering--physics-simulation) (19)
 - [Narrative & Long-form Audio](#narrative--long-form-audio) (2)
 
 </details>
@@ -339,7 +339,7 @@
 |**2026-12-17**|**AnySole: Visual-Tactile Human Motion Reconstruction under Visual Failure**|Yuxuan Fang et.al.|[@2612.28751](http://arxiv.org/abs/2612.28751)|null|
 |**2026-12-17**|**See as I Move, Move as I See: World Modeling with Human Motion**|Jungbin Cho et.al.|[@2612.28024](http://arxiv.org/abs/2612.28024)|null|
 
-<p align=right>(<a href=#updated-on-20261218>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261219>back to top</a>)</p>
 
 ## Computational Design, Mechanism & Fabrication
 
@@ -391,7 +391,7 @@
 |**2026-12-13**|**VoxWeave: Watertight Mesh Reconstruction via Differentiable Parametric Surfaces**|Dongdong Bai et.al.|[@2612.20533](http://arxiv.org/abs/2612.20533)|null|
 |**2026-12-16**|**PromptMorph: LLM-Driven Workflow for Text-to-3D Parametric Modeling in Architecture**|Stella Salta et.al.|[@2612.27304](http://arxiv.org/abs/2612.27304)|null|
 
-<p align=right>(<a href=#updated-on-20261218>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261219>back to top</a>)</p>
 
 ## Sketch-based & Creative HCI Tools
 
@@ -474,7 +474,7 @@
 |**2026-12-12**|**Plotscape: An Authoring Environment for Forming and Maintaining Logic in Branching Narratives**|Zhenglei Liu et.al.|[@2612.20069](http://arxiv.org/abs/2612.20069)|null|
 |**2026-12-16**|**Embedding Human Spatial Experience in Architectural Design Tools: An HCI Bridging Lens across Cognitive Science, Neuroscience, AI and Design**|Esen K. Tütüncü et.al.|[@2612.27567](http://arxiv.org/abs/2612.27567)|null|
 
-<p align=right>(<a href=#updated-on-20261218>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261219>back to top</a>)</p>
 
 ## Vision-Language & Action Models (VLA/VLM)
 
@@ -3448,7 +3448,7 @@
 |**2026-12-17**|**GameEvoBench: Evaluating Multimodal Coding Agents under Evolving Game Requirements**|Xinyi Zhou et.al.|[@2612.28293](http://arxiv.org/abs/2612.28293)|null|
 |**2026-12-17**|**Act, Observe, Evolve: Dynamics-Grounded Real2Sim2Real for Adaptive Deformable Manipulation**|Jingchen Nie et.al.|[@2612.28265](http://arxiv.org/abs/2612.28265)|null|
 
-<p align=right>(<a href=#updated-on-20261218>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261219>back to top</a>)</p>
 
 ## World Models & Generative Video
 
@@ -5334,7 +5334,7 @@
 |**2026-12-17**|**Beyond Motion Style Similarity: Camera Motion Plagiarism Detection and Localization in Generative Videos**|Chengguo Zhang et.al.|[@2612.27918](http://arxiv.org/abs/2612.27918)|null|
 |**2026-12-17**|**SuperDose: Sample-Efficient Treatment Learning Inside a Neural World Model for Mechanistic Physiological Models**|Bing Hu et.al.|[@2612.27897](http://arxiv.org/abs/2612.27897)|null|
 
-<p align=right>(<a href=#updated-on-20261218>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261219>back to top</a>)</p>
 
 ## 3D Understanding: Reconstruction & Generation
 
@@ -6364,7 +6364,7 @@
 |**2026-12-16**|**PromptMorph: LLM-Driven Workflow for Text-to-3D Parametric Modeling in Architecture**|Stella Salta et.al.|[@2612.27304](http://arxiv.org/abs/2612.27304)|null|
 |**2026-12-16**|**MoWorld-1.5: A Reconstruction-Native World Model for Navigable 3D Worlds**|Qi Zhu et.al.|[@2612.27264](http://arxiv.org/abs/2612.27264)|null|
 
-<p align=right>(<a href=#updated-on-20261218>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261219>back to top</a>)</p>
 
 ## Embodied AI & Robot Learning
 
@@ -7076,7 +7076,7 @@
 |**2026-12-17**|**PianoDream: Sample-Efficient Dexterous Piano Playing through Differentiable World Models**|Shengyuan Wang et.al.|[@2612.28310](http://arxiv.org/abs/2612.28310)|null|
 |**2026-12-17**|**DAS-Sim2Real: A Decoupled Actuator--Spring Sim2Real Framework for Reinforcement Learning with High-Reduction-Ratio, Low-Stiffness Series Elastic Actuators**|Manabu Endo et.al.|[@2612.28140](http://arxiv.org/abs/2612.28140)|null|
 
-<p align=right>(<a href=#updated-on-20261218>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261219>back to top</a>)</p>
 
 ## Narrative & Long-form Audio
 
@@ -7137,7 +7137,7 @@
 |**2026-12-10**|**AudioMixdown: Specialize with Multi-Reward RL, Then Distill into One Video-to-Audio Generative Model**|Sichen Zhu et.al.|[@2612.16135](http://arxiv.org/abs/2612.16135)|null|
 |**2026-12-17**|**Are the Judges Really Listening? Causal Acoustic Grounding for Reliable Long-Audio Evaluation**|Zekai Sun et.al.|[@2612.28509](http://arxiv.org/abs/2612.28509)|null|
 
-<p align=right>(<a href=#updated-on-20261218>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261219>back to top</a>)</p>
 
 ## Neural Rendering & Physics Simulation
 
@@ -7289,7 +7289,7 @@
 |**2026-12-16**|**Efficient Conversion of 3D PBR Meshes to a Relightable Triplane-Based 3D Gaussian Splatting Representation for Transmission**|Dae Yeol Lee et.al.|[@2612.27441](http://arxiv.org/abs/2612.27441)|null|
 |**2026-12-16**|**Compositional Inverse Rendering: Objects as Imperfect Light Probes**|Paul-Emile Barranger et.al.|[@2612.27394](http://arxiv.org/abs/2612.27394)|null|
 
-<p align=right>(<a href=#updated-on-20261218>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261219>back to top</a>)</p>
 
 ## Motion Authoring, Editing & Retargeting
 
@@ -7313,7 +7313,7 @@
 |**2026-12-15**|**XRetarget: Cross-Robot Humanoid Motion Retargeting via Transfer of Link Orientations and Foot-Contact Timing**|Yu Du et.al.|[@2612.23821](http://arxiv.org/abs/2612.23821)|null|
 |**2026-12-17**|**IMA-XR: A Modular Architecture for Lifelong-Learning Motion Agents in XR**|Bertram Taetz et.al.|[@2612.28180](http://arxiv.org/abs/2612.28180)|null|
 
-<p align=right>(<a href=#updated-on-20261218>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261219>back to top</a>)</p>
 
 [contributors-shield]: https://img.shields.io/github/contributors/AlanSynn/arxiv-digest.svg?style=for-the-badge
 [contributors-url]: https://github.com/AlanSynn/arxiv-digest/graphs/contributors

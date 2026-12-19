@@ -192,4 +192,3 @@
 | 2026-12-07 | **TaskPart: Downstream-Oriented Part Decomposition of 3D Assets** | Computational Design, Mechanism & Fabrication | 0.25 | 3D printing | [@2612.11164](http://arxiv.org/abs/2612.11164) | null |
 | 2026-12-06 | **Eikonal Splines: Efficient Inverse Rendering of Time-Varying Refractive Media** | Neural Rendering & Physics Simulation | 0.67 | inverse rendering | [@2612.09289](http://arxiv.org/abs/2612.09289) | null |
 | 2026-12-05 | **CultureLens: Steerable Human-AI Video Storytelling with Cultural Transcreation Strategies** | Sketch-based & Creative HCI Tools | 0.33 | creative tool | [@2612.08975](http://arxiv.org/abs/2612.08975) | null |
-| 2026-12-04 | **Rigid 3D Object Alignment: Optimization vs. Feed-Forward Prediction** | Neural Rendering & Physics Simulation | 0.50 | differentiable rendering | [@2612.08181](http://arxiv.org/abs/2612.08181) | null |
