@@ -3,10 +3,10 @@
 [![Stargazers][stars-shield]][stars-url]
 [![Issues][issues-shield]][issues-url]
 
-## 📚 Updated on 2026.12.19
+## 📚 Updated on 2026.12.20
 
 <details open>
-<summary>📑 Table of Contents — 2026-12-19</summary>
+<summary>📑 Table of Contents — 2026-12-20</summary>
 
 **By category**
 - [Motion Authoring, Editing & Retargeting](#motion-authoring-editing--retargeting) (3)
@@ -14,7 +14,7 @@
 - [Vision-Language & Action Models (VLA/VLM)](#vision-language--action-models-vlavlm) (32)
 - [World Models & Generative Video](#world-models--generative-video) (38)
 - [Computational Design, Mechanism & Fabrication](#computational-design-mechanism--fabrication) (5)
-- [Sketch-based & Creative HCI Tools](#sketch-based--creative-hci-tools) (6)
+- [Sketch-based & Creative HCI Tools](#sketch-based--creative-hci-tools) (5)
 - [3D Understanding: Reconstruction & Generation](#3d-understanding-reconstruction--generation) (28)
 - [Embodied AI & Robot Learning](#embodied-ai--robot-learning) (30)
 - [Neural Rendering & Physics Simulation](#neural-rendering--physics-simulation) (19)
@@ -32,7 +32,7 @@
 |**2026-12-15**|**XRetarget: Cross-Robot Humanoid Motion Retargeting via Transfer of Link Orientations and Foot-Contact Timing**|Yu Du et.al.|[@2612.23821](http://arxiv.org/abs/2612.23821)|null|
 |**2026-12-12**|**Neural Motion Path: A Path-Based Authoring System for Pre-Rendered Character Animation**|Jiwon Yi et.al.|[@2612.19929](http://arxiv.org/abs/2612.19929)|null|
 
-<p align=right>(<a href=#updated-on-20261219>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261220>back to top</a>)</p>
 
 ## Character Motion Synthesis & Animation
 
@@ -74,7 +74,7 @@
 |**2026-12-09**|**DeSMo: Unlocking the Potential of Image Data for Video DiTs via Decoupling Subject-Motion**|Jie Qin et.al.|[@2612.14313](http://arxiv.org/abs/2612.14313)|null|
 |**2026-12-09**|**LoFA-T2T2M: Language-only Format Alignment for Controllable Text-to-Motion Generation**|Yifei Zhu et.al.|[@2612.14280](http://arxiv.org/abs/2612.14280)|null|
 
-<p align=right>(<a href=#updated-on-20261219>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261220>back to top</a>)</p>
 
 ## Vision-Language & Action Models (VLA/VLM)
 
@@ -113,7 +113,7 @@
 |**2026-12-17**|**GameEvoBench: Evaluating Multimodal Coding Agents under Evolving Game Requirements**|Xinyi Zhou et.al.|[@2612.28293](http://arxiv.org/abs/2612.28293)|null|
 |**2026-12-17**|**Act, Observe, Evolve: Dynamics-Grounded Real2Sim2Real for Adaptive Deformable Manipulation**|Jingchen Nie et.al.|[@2612.28265](http://arxiv.org/abs/2612.28265)|null|
 
-<p align=right>(<a href=#updated-on-20261219>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261220>back to top</a>)</p>
 
 ## World Models & Generative Video
 
@@ -158,7 +158,7 @@
 |**2026-12-17**|**Beyond Motion Style Similarity: Camera Motion Plagiarism Detection and Localization in Generative Videos**|Chengguo Zhang et.al.|[@2612.27918](http://arxiv.org/abs/2612.27918)|null|
 |**2026-12-17**|**SuperDose: Sample-Efficient Treatment Learning Inside a Neural World Model for Mechanistic Physiological Models**|Bing Hu et.al.|[@2612.27897](http://arxiv.org/abs/2612.27897)|null|
 
-<p align=right>(<a href=#updated-on-20261219>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261220>back to top</a>)</p>
 
 ## Computational Design, Mechanism & Fabrication
 
@@ -170,7 +170,7 @@
 |**2026-12-10**|**Soft impedance learning in musculoskeletal simulation enables versatile knee exoskeleton control**|Ilseung Park et.al.|[@2612.16077](http://arxiv.org/abs/2612.16077)|null|
 |**2026-12-07**|**TaskPart: Downstream-Oriented Part Decomposition of 3D Assets**|Jiahao Chang et.al.|[@2612.11164](http://arxiv.org/abs/2612.11164)|null|
 
-<p align=right>(<a href=#updated-on-20261219>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261220>back to top</a>)</p>
 
 ## Sketch-based & Creative HCI Tools
 
@@ -183,7 +183,7 @@
 |**2026-12-09**|**Spatial++: Investigations in Embodied Interaction Configurations for Co-Creating with Real-Time Generative AI**|Summer Chao et.al.|[@2612.15248](http://arxiv.org/abs/2612.15248)|null|
 |**2026-12-05**|**CultureLens: Steerable Human-AI Video Storytelling with Cultural Transcreation Strategies**|Xiangze Meng et.al.|[@2612.08975](http://arxiv.org/abs/2612.08975)|null|
 
-<p align=right>(<a href=#updated-on-20261219>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261220>back to top</a>)</p>
 
 ## 3D Understanding: Reconstruction & Generation
 
@@ -218,7 +218,7 @@
 |**2026-12-15**|**CountRnG: Make Every Training Sample Count in Unified 3D Reconstruction**|Zhelun Shen et.al.|[@2612.24299](http://arxiv.org/abs/2612.24299)|null|
 |**2026-12-15**|**UniBody: One Decoder Is Enough for Label-Free Acceleration of SAM 3D Body**|Dara Varam et.al.|[@2612.24195](http://arxiv.org/abs/2612.24195)|null|
 
-<p align=right>(<a href=#updated-on-20261219>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261220>back to top</a>)</p>
 
 ## Embodied AI & Robot Learning
 
@@ -255,7 +255,7 @@
 |**2026-12-13**|**AGenCode: Agents Synthesize Generalizable Low-Level Code Policies for Dexterous Manipulation and Humanoid Control**|Zixuan Liu et.al.|[@2612.20951](http://arxiv.org/abs/2612.20951)|null|
 |**2026-12-13**|**Nav2Manip: Bridging Long-Horizon Navigation and Physical Manipulation with a Unified Model**|Jiahang Liu et.al.|[@2612.20732](http://arxiv.org/abs/2612.20732)|null|
 
-<p align=right>(<a href=#updated-on-20261219>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261220>back to top</a>)</p>
 
 ## Neural Rendering & Physics Simulation
 
@@ -282,7 +282,7 @@
 |**2026-12-06**|**Eikonal Splines: Efficient Inverse Rendering of Time-Varying Refractive Media**|Omkar Vengurlekar et.al.|[@2612.09289](http://arxiv.org/abs/2612.09289)|null|
 |**2026-12-04**|**Rigid 3D Object Alignment: Optimization vs. Feed-Forward Prediction**|Ostap Khomenko et.al.|[@2612.08181](http://arxiv.org/abs/2612.08181)|null|
 
-<p align=right>(<a href=#updated-on-20261219>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261220>back to top</a>)</p>
 
 ## Narrative & Long-form Audio
 
@@ -291,7 +291,7 @@
 |**2026-12-17**|**Are the Judges Really Listening? Causal Acoustic Grounding for Reliable Long-Audio Evaluation**|Zekai Sun et.al.|[@2612.28509](http://arxiv.org/abs/2612.28509)|null|
 |**2026-12-10**|**AudioMixdown: Specialize with Multi-Reward RL, Then Distill into One Video-to-Audio Generative Model**|Sichen Zhu et.al.|[@2612.16135](http://arxiv.org/abs/2612.16135)|null|
 
-<p align=right>(<a href=#updated-on-20261219>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261220>back to top</a>)</p>
 
 [contributors-shield]: https://img.shields.io/github/contributors/AlanSynn/arxiv-digest.svg?style=for-the-badge
 [contributors-url]: https://github.com/AlanSynn/arxiv-digest/graphs/contributors

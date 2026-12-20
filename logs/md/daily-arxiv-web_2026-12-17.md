@@ -3,7 +3,7 @@
 [![Stargazers][stars-shield]][stars-url]
 [![Issues][issues-shield]][issues-url]
 
-## 📚 Updated on 2026.12.19
+## 📚 Updated on 2026.12.20
 
 <details>
   <summary>Table of Contents</summary>
@@ -30,7 +30,7 @@
 - 2026-12-12, **Neural Motion Path: A Path-Based Authoring System for Pre-Rendered Character Animation**, Jiwon Yi et.al., Paper: [@2612.19929](http://arxiv.org/abs/2612.19929)
 > **Abstract:** Authoring high-quality character animation is essential in multimedia production, especially for pre-rendered formats such as films and TV series. These workflows are often iterative, requiring frequent adjustments and immediate visual feedback, and typically involve editing existing motion, such as mocap data. We present Neural Motion Path (NMP), a deep learning-based system designed to support this authoring process by enabling full-body motion editing through joint-level motion path manipulation. While joint rotations are essential for expressive human motion, explicitly specifying them imposes a significant burden on users; NMP addresses this challenge by enabling intuitive position-only motion path editing while implicitly inferring plausible rotation trajectories. To address the inherent tension between motion plausibility and precise constraint satisfaction, NMP explicitly decouples motion synthesis from constraint enforcement within an autoregressive framework. NMP generates realistic, context-aware motion without fine-tuning every path detail, making it accessible to novices while supporting the demands of detailed animation authoring. It combines a motion generator with a novel RotationNet for inferring joint rotation, and a constraint imposer that enforces end-effector constraints via an Explicit-Weight Sparse Expert Model (EW-SEM). The system supports terrain adaptation and authoring operations like Concatenate, Insert, and Mix. Implemented as a Blender add-on, NMP supports real-time playback and interactive workflows. A user study with novice users shows that NMP improves satisfaction, efficiency, and perceived motion quality compared to the conventional layered keyframing approach, highlighting its potential as an accessible and effective authoring tool.
 
-<p align=right>(<a href=#updated-on-20261219>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261220>back to top</a>)</p>
 
 ## Character Motion Synthesis & Animation
 
@@ -105,7 +105,7 @@
 - 2026-12-09, **LoFA-T2T2M: Language-only Format Alignment for Controllable Text-to-Motion Generation**, Yifei Zhu et.al., Paper: [@2612.14280](http://arxiv.org/abs/2612.14280)
 > **Abstract:** We introduce LoFA (Language-only Format Alignment), a framework that transforms text-to-motion generation by reformulating it as an interpretable language-to-language reasoning task. Rather than directly mapping linguistic input to motion features through a black-box process, LoFA first enters a "thinking phase": generating a structured "think" narrative that explicitly describes the spatial logic and causal dynamics of the movement, and writing a detailed step-by-step script that serves as a convenient interface for further human editing. To achieve ultimate interpretability and editability, we have moved away from traditional VAE latent space codebooks in favor of a fully readable, structured "Action Language". By pre-defining the approximate range of motion for human joints, the LLM can precisely describe or modify movement details for a specific frame or joint, much like writing code. Finally, these detailed motion scripts are rendered into natural, continuous human motion by a meticulously designed diffusion-based executor. By decoupling semantic reasoning from physical execution, LoFA transforms text-to-motion generation into interpretable, editable, and logically grounded language reasoning, followed by physical realization. Experiments demonstrate that this non-black-box Action Language representation not only achieves high motion quality but also empowers users with more direct capabilities for modification and editing.
 
-<p align=right>(<a href=#updated-on-20261219>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261220>back to top</a>)</p>
 
 ## Vision-Language & Action Models (VLA/VLM)
 
@@ -174,7 +174,7 @@
 - 2026-12-17, **Act, Observe, Evolve: Dynamics-Grounded Real2Sim2Real for Adaptive Deformable Manipulation**, Jingchen Nie et.al., Paper: [@2612.28265](http://arxiv.org/abs/2612.28265)
 > **Abstract:** How can robots learn to manipulate complex deformable objects through scalable physical experimentation? Real-world trials are costly and difficult to reproduce, while simulation requires accurate predictions of object responses to new actions.   Our key insight is that object dynamics connects physical world modeling and manipulation policy learning. We introduce Act, Observe, Evolve (AOE), a dynamics-grounded Real2Sim2Real framework that enables AI agents to conduct physical experiments across both learning processes.   AOE combines structural priors with action-conditioned 4D supervision from real interactions to build reusable simulation assets. Agents test modeling assumptions through recorded action replay and conduct parallel experiments from shared simulation states to refine executable skills and manipulation policies.   Real-world feedback drives the co-evolution of models and policies. Measured object responses guide model refinement, while agents revisit challenging decisions in simulation to improve policies. In turn, policy experiments reveal which physical predictions matter most for subsequent decisions, guiding model calibration.   In simulated rope routing, agents with physical experimentation tools solve 7 or 8 of 8 development layouts after one revision, while those without solve none. Across four real-world manipulation tasks, one round of deployment feedback raises overall success from 69.2% to 84.6%.
 
-<p align=right>(<a href=#updated-on-20261219>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261220>back to top</a>)</p>
 
 ## World Models & Generative Video
 
@@ -255,7 +255,7 @@
 - 2026-12-17, **SuperDose: Sample-Efficient Treatment Learning Inside a Neural World Model for Mechanistic Physiological Models**, Bing Hu et.al., Paper: [@2612.27897](http://arxiv.org/abs/2612.27897)
 > **Abstract:** Mechanistic models of physiology can serve as virtual patients for learning treatment policies, but model-free reinforcement learning may require tens of millions of simulated steps. We examined whether fitting a neural world model to simulator transitions could reduce this computational cost, including when the simulator provides no usable gradient. SuperDose fits a world model to predict physiological state one control step ahead and trains a dosing policy by backpropagating the treatment objective through 32-step rollouts of the learned model. We evaluated SuperDose using a published potassium homeostasis model and the UVA/Padova type 1 diabetes simulator with insulin-pump rules. World-model training matched the treatment score achieved by direct training through the mechanistic model while requiring up to 8.9-fold fewer simulations. With insulin-pump rules, for which the exact gradient is zero almost everywhere, it matched training through a manually relaxed simulator. Learned policies maintained normal-range potassium as long as a tuned dosing rule and kept glucose in range 83.5% of the time, compared with 77.5% for a tuned proportional-integral-derivative controller. A world model fitted once to one million designed simulations also reproduced published experiments within 0.04 mmol/L and supported additional applications without further mechanistic simulation, although rollouts diverged for some held-out virtual adults with diabetes. Neural world models can substantially reduce the mechanistic-model simulations required to learn treatment policies, including when the simulator provides no usable gradient. Their reliability, however, depends on adequate coverage of the relevant states and interventions in the training data. These findings apply to simulated physiological systems and do not establish clinical treatment performance.
 
-<p align=right>(<a href=#updated-on-20261219>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261220>back to top</a>)</p>
 
 ## Computational Design, Mechanism & Fabrication
 
@@ -270,7 +270,7 @@
 - 2026-12-07, **TaskPart: Downstream-Oriented Part Decomposition of 3D Assets**, Jiahao Chang et.al., Paper: [@2612.11164](http://arxiv.org/abs/2612.11164)
 > **Abstract:** Generated 3D assets typically arrive as a single fused surface, yet the tasks that put them to use need parts, and each task needs its own: an articulated object needs its moving components, a character its body apart from clothing and props, and a printed figure pieces that print separately. Existing part methods, however, are built without the downstream task in mind: what counts as a part is fixed by a granularity parameter, by the training annotations or by user-supplied names, not by what the parts are for. We present TaskPart, a part decomposition system in which the downstream task decides the parts. Each task is specified by split rules that say which parts to separate and where each part ends. Given an asset, a language model plans named parts under these rules, and an image model segments them in multiple rendered views under the same rules, so that the boundary of a part follows the task and not its name alone. TexFuse, a flow model that treats part labels as a texture in a structured 3D latent space, then lifts this multi-view segmentation to a consistent segmentation of the 3D surface, and PartFill, a coarse-to-fine cascade of part-aware flow models, generates the complete geometry of every part from the labelled surface. By switching the split rules, TaskPart adapts the decomposition of the same asset to different downstream tasks (Figure 1) and delivers parts that each task can use directly. Experiments on a benchmark with human part annotations show that TaskPart decomposes objects more accurately than recent part segmentation and part generation methods, and that its parts benefit a range of downstream applications, including articulation, rigging, 3D printing and export.
 
-<p align=right>(<a href=#updated-on-20261219>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261220>back to top</a>)</p>
 
 ## Sketch-based & Creative HCI Tools
 
@@ -287,7 +287,7 @@
 - 2026-12-05, **CultureLens: Steerable Human-AI Video Storytelling with Cultural Transcreation Strategies**, Xiangze Meng et.al., Paper: [@2612.08975](http://arxiv.org/abs/2612.08975)
 > **Abstract:** Short-form videos are essential for cross-cultural communication, yet general-purpose text-to-video AI tools can produce stereotypes or literal translations of cultural terms. However, little research has tackled this. Based on a formative study (N=8), we designed and implemented CultureLens, an interactive video generation workbench that supports creators in explicitly steering cross-cultural translation through four transcreation (translation and creation) modes -- Literal, Analogy, Explanation, and Sensation- covering video narrative structure reconstruction, audiovisual presentation, and voice-over narration. Mixed-methods studies from creator (N=18) and audience (N=54) perspectives suggest that CultureLens reduces mental demand compared to a general-purpose LLM baseline while ensuring usability and videos generated reduce stereotypical perception among Western audience. Findings further suggest translation is not merely textual substitution but a restructuring of the video's narrative framework. Moreover, the greater the cultural distance, the more translation choices affect audience comprehension. We discuss design implications for cross-cultural AI creative tools.
 
-<p align=right>(<a href=#updated-on-20261219>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261220>back to top</a>)</p>
 
 ## 3D Understanding: Reconstruction & Generation
 
@@ -348,7 +348,7 @@
 - 2026-12-15, **UniBody: One Decoder Is Enough for Label-Free Acceleration of SAM 3D Body**, Dara Varam et.al., Paper: [@2612.24195](http://arxiv.org/abs/2612.24195)
 > **Abstract:** Whole-body 3D human mesh recovery pipelines such as SAM~3D~Body have set a strong standard for accurate 3D reconstruction from a single image. Their accelerated successors have aimed at speeding up this reconstruction without sacrificing accuracy. However, they remain architecturally bottlenecked: by decoupling body and hand estimation, these methods encode two high-resolution hand crops per person, decode them separately, and then combine their outputs through heuristic functions. This per-person branching limits not only the throughput, but also the scaling to multi-person scenes. We present UniBody, a unified, single-decoder design that discards the separate hand decoder and heuristic fusion, feeding tokens from one body crop and two low-resolution hand crops directly into the body decoder. UniBody is distilled from Fast SAM~3D~Body on unlabeled images and reads around a third of the vision tokens, while outperforming or matching its teacher within a small pre-defined margin on all metrics and benchmarks. We demonstrate that single-decoder unification enables aggressive token reductions: UniBody runs $1.8\times$ faster than Fast SAM~3D~Body for one person and $3.1\times$ for 16 ($8.9\times$ and $7.5\times$ faster than SAM~3D~Body). It also needs $2.3\times$ less GPU energy per frame than its teacher for one person and $3.3\times$ for 16, exceeding the corresponding speedups, and it processes four people for about the energy that its teacher spends on one. No baseline we evaluate is both more energy-efficient and more accurate.
 
-<p align=right>(<a href=#updated-on-20261219>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261220>back to top</a>)</p>
 
 ## Embodied AI & Robot Learning
 
@@ -413,7 +413,7 @@
 - 2026-12-13, **Nav2Manip: Bridging Long-Horizon Navigation and Physical Manipulation with a Unified Model**, Jiahang Liu et.al., Paper: [@2612.20732](http://arxiv.org/abs/2612.20732)
 > **Abstract:** General-purpose household robots are expected to follow language instructions across rooms, integrating long-horizon navigation with precise object interaction. However, the separation of navigation and manipulation introduces brittle execution handoffs, hindering reliable mobile manipulation and scalable learning from heterogeneous embodied data. We introduce Nav2Manip, to our knowledge the first unified model for Vision-Language Navigation and Manipulation (VLNM) that continuously follows route-level language instructions from long-horizon navigation across rooms through physical grasping, with zero-shot sim-to-real transfer. To reconcile the conflicting memory demands of navigation and manipulation, we introduce Asymmetric Temporal Memory, which channels historical context through current representations to guide action generation. Correlation-Aware Noise Forcing facilitates coordinated whole-body action generation by learning an observation-conditioned, full-covariance Gaussian source for flow matching. We establish Nav2Manip-Bench, a benchmark requiring robots to navigate to designated locations and physically grasp target objects under natural-language guidance. Trained on only simulated data, Nav2Manip improves Success Rate by 18.8 percentage points over the baseline on Nav2Manip-Bench and successfully transfers to physical robots without real-world fine-tuning. We will release the benchmark, the data and the model.
 
-<p align=right>(<a href=#updated-on-20261219>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261220>back to top</a>)</p>
 
 ## Neural Rendering & Physics Simulation
 
@@ -458,7 +458,7 @@
 - 2026-12-04, **Rigid 3D Object Alignment: Optimization vs. Feed-Forward Prediction**, Ostap Khomenko et.al., Paper: [@2612.08181](http://arxiv.org/abs/2612.08181)
 > **Abstract:** We study rigid 3D asset alignment: placing an independently generated 3D asset onto a base object via a rigid transformation, without modifying geometry. We contrast two paradigms: (i) an optimization baseline based on differentiable rendering, which is accurate but requires reference views and minutes of compute per asset, and (ii) a feed-forward Vision-Language-Action (VLA) model that regresses the transformation in a single sub-second forward pass, optionally without any reference views. To enable this study, we curate a large-scale dataset of 905k asset-base pairs with ground-truth transformations derived from PartVerse-XL. Our analysis reveals a pronounced accuracy-efficiency trade-off: the feed-forward model matches the optimization baseline on translation while falling substantially short on rotation, and we analyze the causes of this gap. Our results position feed-forward prediction as a fast, reference-free initialization for downstream refinement, and the dataset as a foundation for future alignment research.
 
-<p align=right>(<a href=#updated-on-20261219>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261220>back to top</a>)</p>
 
 ## Narrative & Long-form Audio
 
@@ -467,7 +467,7 @@
 - 2026-12-10, **AudioMixdown: Specialize with Multi-Reward RL, Then Distill into One Video-to-Audio Generative Model**, Sichen Zhu et.al., Paper: [@2612.16135](http://arxiv.org/abs/2612.16135)
 > **Abstract:** Reinforcement learning (RL) with reward models improves pretrained image and video generative models, but a general-purpose video-to-audio (V2A) generative model must serve various audio domains that may disagree on what to reward. Some rewards apply to only one audio domain. A shared reward can be valued in opposite directions in different domains. Domains also need different amounts of RL training. We introduce AudioMixdown, a post-training recipe built on this observation and the final video-to-audio model it produces. We train one expert per audio domain from the same pretrained weights, each with diffusion RL on its own mix of general and domain-specific rewards, and keep a checkpoint at its own step. We then distill the domain experts into a single student model by routed on-policy distillation: the student generates its own samples and, at every sampler timestep, matches the velocity of the expert for each sample's domain. In our experiments, the distilled model preserves most of the experts' gains in their domains, resulting in a unified model that improves on the base model in every expert's audio domain. We apply the proposed recipe to AudioX for sound effects, instrument music, and background music video-to-audio generation, exploring an effective recipe to keep RL affordable on the 2.2B-parameter model. The resulting AudioMixdown model improves on its base model on almost every metric in each input mode, including metrics never used as rewards, and outperforms PrismAudio, the prior RL-trained video-to-audio model, on most evaluation metrics.
 
-<p align=right>(<a href=#updated-on-20261219>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261220>back to top</a>)</p>
 
 [contributors-shield]: https://img.shields.io/github/contributors/AlanSynn/arxiv-digest.svg?style=for-the-badge
 [contributors-url]: https://github.com/AlanSynn/arxiv-digest/graphs/contributors
