@@ -199,6 +199,3 @@
 | 2026-12-14 | **ShinySDF: Neural Surface Rendering for Anisotropic Reflectance** | Neural Rendering & Physics Simulation | 0.33 | neural rendering | [@2612.22592](http://arxiv.org/abs/2612.22592) | null |
 | 2026-12-13 | **VoxWeave: Watertight Mesh Reconstruction via Differentiable Parametric Surfaces** | Computational Design, Mechanism & Fabrication | 0.25 | 3D printing | [@2612.20533](http://arxiv.org/abs/2612.20533) | null |
 | 2026-12-12 | **Plotscape: An Authoring Environment for Forming and Maintaining Logic in Branching Narratives** | Sketch-based & Creative HCI Tools | 0.67 | authoring | [@2612.20069](http://arxiv.org/abs/2612.20069) | null |
-| 2026-12-11 | **"I Know My Method, but Not How to Show It": Human-AI Collaborative Progressive Intent Specification for Methodology Figure Authoring** | Sketch-based & Creative HCI Tools | 0.67 | authoring | [@2612.18193](http://arxiv.org/abs/2612.18193) | null |
-| 2026-12-11 | **Photometric Stereo Prior Boosted Sparse Multi-View Stereo** | Neural Rendering & Physics Simulation | 0.33 | neural rendering | [@2612.18683](http://arxiv.org/abs/2612.18683) | null |
-| 2026-12-11 | **DF$^3$-3DGS: Learning from Cross-View Inconsistency for Distractor-free Feed-forward 3D Gaussian Splatting** | Neural Rendering & Physics Simulation | 0.33 | neural rendering | [@2612.32404](http://arxiv.org/abs/2612.32404) | null |

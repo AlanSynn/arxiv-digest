@@ -3,7 +3,7 @@
 [![Stargazers][stars-shield]][stars-url]
 [![Issues][issues-shield]][issues-url]
 
-## 📚 Updated on 2026.12.25
+## 📚 Updated on 2026.12.26
 
 <details>
   <summary>Table of Contents</summary>
@@ -678,7 +678,7 @@
 - 2026-12-23, **DynaPreserve: Temporally Aligned Dynamic Preservation for Text-Guided Multi-Human Motion Editing**, Yebin Yang et.al., Paper: [@2612.39810](http://arxiv.org/abs/2612.39810)
 > **Abstract:** Text-guided multi-human motion editing must follow language instructions while preserving source content unrelated to the requested change. This is challenging because preservation varies across time, body parts, and interacting participants, while source and edited motions may be temporally misaligned. We introduce DynaPreserve, a DTW-guided framework that represents preservation as a continuous unit-level plan specifying what to preserve, how strongly, and from which source time. DTW supervision over trajectory, body-part, and interaction units trains a source-text predictor to estimate preservation strengths and temporal alignments. The predicted plan warps the source onto the output timeline and guides diffusion through a feature-level preservation field, noisy-space soft overwrite, and text-conditioned preserve guidance. We further introduce DualEdit, adding 10,410 fine-grained dyadic editing triplets to InterEdit3D for a total of 15,571 triplets. Experiments on both datasets demonstrate improved source preservation, target alignment, and motion quality. The dataset and code will be publicly released.
 
-<p align=right>(<a href=#updated-on-20261225>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261226>back to top</a>)</p>
 
 ## Computational Design, Mechanism & Fabrication
 
@@ -779,7 +779,7 @@
 - 2026-12-24, **Accelerating the Loop-Constrained Articulated Body Algorithm with Local Constraint Embedding**, Ajay Suresha Sathya et.al., Paper: [@2612.40245](http://arxiv.org/abs/2612.40245)
 > **Abstract:** Gears and four-bar linkages impose local kinematic constraints, while contact with the ground can couple joints across an entire robot. This work introduces LCE-LCABA, a recursive forward dynamics algorithm that combines local constraint embedding (LCE) with the loop-constrained articulated body algorithm (LCABA). We derive the recursion from Gauss' principle of least constraint on a tree of aggregate links. Independent coordinates within each aggregate link satisfy the embedded constraints by construction. The same recursion enforces long-range constraints implicitly through proximal iterations and propagates the resulting inertial couplings within and between aggregate links. Across 35 scenarios with both local and long-range loops, our single-threaded C++ implementation in Pinocchio achieves median speedups of 2.12x over fully implicit LCABA and 1.91x over a dense projected solver. In stance, embedding Mini Cheetah's gears and Cassie's leg linkages yields speedups of 1.94x and 1.56x over LCABA, respectively.
 
-<p align=right>(<a href=#updated-on-20261225>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261226>back to top</a>)</p>
 
 ## Sketch-based & Creative HCI Tools
 
@@ -944,7 +944,7 @@
 - 2026-12-22, **Making Co-Creativity Observable: Mapping Claims to Evidence in Evaluations of Generative AI Creativity Support Tools at CHI**, Daijin Yang et.al., Paper: [@2612.38000](http://arxiv.org/abs/2612.38000)
 > **Abstract:** Generative AI increasingly participates in creative work, and studies of GenAI-based Creativity Support Tools make many claims. Whether these claims can be trusted and compared depends on their evidence. Prior reviews note claim-measure mismatches, yet which evidence supports which claim remains unclear. We conducted a scoping review of 202 CHI papers, tracing 1,741 claims to their evidence. We identified 12 dimensions in three themes: studies evaluate not only what systems offer (System Affordances) but also how people and AI work together (Interactional Dynamics) and what co-creation yields (Co-Creative Gains). Across these dimensions, alignment was high but narrow: 88% of claims were directly aligned, many by claiming only what participants perceived, and claims about lasting effects were rarely backed by later evidence. Building on these findings, we propose a claim-level workflow for designing and appraising studies and judging which findings are comparable, supporting more rigorous evaluation in human-AI co-creativity and HCI.
 
-<p align=right>(<a href=#updated-on-20261225>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261226>back to top</a>)</p>
 
 ## Vision-Language & Action Models (VLA/VLM)
 
@@ -7213,7 +7213,7 @@
 - 2026-12-24, **Measure, Then Decide: Small Vision-Language Models for Reading Charts**, Rishabh Upadhyay et.al., Paper: [@2612.40490](http://arxiv.org/abs/2612.40490)
 > **Abstract:** Can a small open vision-language model (VLM) that runs on one GPU, so that charts never leave the firm, make rule-based trading decisions from chart images alone? We find that it can, if it is trained to measure rather than to decide: the model writes down the price levels the rule needs, and ordinary code applies the rule. Our benchmark uses Nasdaq-100 futures charts with no ticker and no price labels. Each example shows one intraday session at three time scales, and four tasks, such as which trade setup is present, are labelled by fixed rules over 16 price levels on the charts, each measured as a distance from the current price. Fine-tuned this way, a single Qwen or Gemma reader (9-12B parameters) reaches a setup macro-F1 of .78-.83, and the median of several readers' measurements gives .82-.85. The same models score .08-.22 without fine-tuning and .37-.59 when fine-tuned to predict the label directly. Without retraining, the readers also handle 13 rules they were never trained on (mean macro-F1 .90 on the sealed 2022 test), and the five-reader ensemble loses only .01-.07 on five chart styles not seen in training. On our own chart style a hand-written pixel parser that knows the renderer does as well or better, but it drops to .19-.56 on the new styles until it is reconfigured for them. Our ensemble reaches 87-92% of the score of a proprietary frontier model run through the same pipeline in every period from 2021 to early 2026, including two held-out periods opened only after the ensemble was fixed. In an ablation on 2021-2022, stating the rule raised the frontier model's score from .50-.54 to .95-.96, while exact measurements without the rule barely helped, which is why we leave the rule to code. A single reader takes a median 6.7-9.9 s per example on one H100 GPU, against 42-175 s per frontier-model read-then-code request.
 
-<p align=right>(<a href=#updated-on-20261225>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261226>back to top</a>)</p>
 
 ## World Models & Generative Video
 
@@ -11248,7 +11248,7 @@
 - 2026-12-24, **MemAnchor: Memory-Anchored Denoising for Video World Models**, Yunyi Chen et.al., Paper: [@2612.40151](http://arxiv.org/abs/2612.40151)
 > **Abstract:** Interactive video world models generate scenes in response to user actions. To maintain a consistent world, previously observed regions should retain their appearance when revisited, even after long rollouts. Existing memory-augmented models condition the generator on retrieved history, yet revisited regions still exhibit visual drift. We propose MemAnchor, a memory-anchored denoising framework that treats reprojected history as a partial observation of the target view. Alongside historical context frames, MemAnchor builds a target-aligned latent memory canvas by reprojecting a source frame using depth and camera pose, then filling missing regions with patch-level memory from a 3D point bank. On covered patches, the canvas is noised to match the current denoising level and blended directly into the latent being denoised. An annealed schedule progressively reduces anchoring strength to zero during early denoising, using memory to stabilize scene layout while leaving later steps to refine visual details without further canvas injection. We fine-tune MemAnchor with self-generated memory, without changing the architecture or adding context tokens. On both first- and third-person MIND, MemAnchor achieves the best memory consistency, improving PSNR over the strongest published baseline by 3.69 dB and 1.05 dB, respectively.
 
-<p align=right>(<a href=#updated-on-20261225>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261226>back to top</a>)</p>
 
 ## 3D Understanding: Reconstruction & Generation
 
@@ -13445,7 +13445,7 @@
 - 2026-12-23, **From Parts to Sim: Bottom-Up Autoregressive Generation of Sim-Ready 3D Assets**, Xinyu Lian et.al., Paper: [@2612.39800](http://arxiv.org/abs/2612.39800)
 > **Abstract:** Recent advances in 3D generation have enabled high-quality object synthesis, yet most generated assets remain static, limiting their use in physical simulation and embodied learning. A simulation-ready articulated asset must specify not only its geometry and appearance, but also how its components are organized, how they move, and which physical properties govern their interactions. Existing approaches often recover articulation after geometry generation or represent geometric parts and kinematic links at the same granularity, making it difficult to preserve fine details while maintaining a compact physical structure. We present a bottom-up autoregressive framework that models fine-grained geometric components and rigid kinematic links as distinct but connected levels, enabling the unified generation of geometry, articulation, and simulation-relevant physical attributes, including joint dynamics. To address the scarcity of fully annotated articulated data, we develop a scalable data pipeline and co-train the model using large-scale part-aware geometry and simulation-ready assets. Experiments demonstrate state-of-the-art performance in geometric fidelity, articulation accuracy, and simulation executability. Furthermore, manipulation policies trained on trajectories collected from our generated assets transfer successfully to real-world objects, demonstrating their value for sim-to-real robot learning.
 
-<p align=right>(<a href=#updated-on-20261225>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261226>back to top</a>)</p>
 
 ## Embodied AI & Robot Learning
 
@@ -14950,7 +14950,7 @@
 - 2026-12-23, **From Parts to Sim: Bottom-Up Autoregressive Generation of Sim-Ready 3D Assets**, Xinyu Lian et.al., Paper: [@2612.39800](http://arxiv.org/abs/2612.39800)
 > **Abstract:** Recent advances in 3D generation have enabled high-quality object synthesis, yet most generated assets remain static, limiting their use in physical simulation and embodied learning. A simulation-ready articulated asset must specify not only its geometry and appearance, but also how its components are organized, how they move, and which physical properties govern their interactions. Existing approaches often recover articulation after geometry generation or represent geometric parts and kinematic links at the same granularity, making it difficult to preserve fine details while maintaining a compact physical structure. We present a bottom-up autoregressive framework that models fine-grained geometric components and rigid kinematic links as distinct but connected levels, enabling the unified generation of geometry, articulation, and simulation-relevant physical attributes, including joint dynamics. To address the scarcity of fully annotated articulated data, we develop a scalable data pipeline and co-train the model using large-scale part-aware geometry and simulation-ready assets. Experiments demonstrate state-of-the-art performance in geometric fidelity, articulation accuracy, and simulation executability. Furthermore, manipulation policies trained on trajectories collected from our generated assets transfer successfully to real-world objects, demonstrating their value for sim-to-real robot learning.
 
-<p align=right>(<a href=#updated-on-20261225>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261226>back to top</a>)</p>
 
 ## Narrative & Long-form Audio
 
@@ -15063,7 +15063,7 @@
 - 2026-12-17, **Are the Judges Really Listening? Causal Acoustic Grounding for Reliable Long-Audio Evaluation**, Zekai Sun et.al., Paper: [@2612.28509](http://arxiv.org/abs/2612.28509)
 > **Abstract:** Recent audio-language models show strong performance on long-form audio tasks, and large language model (LLM)-based judges are widely used to evaluate such benchmarks. However, a subtle but critical flaw undermines the reliability of this evaluation pipeline: as generated text lengthens, both generator and judge models become increasingly reliant on language-model priors while gradually detaching from the actual audio content, thus producing untrustworthy evaluation results. To address this issue, we propose the Causal Acoustic Grounding (CAG) Loop, a closed-loop framework that enforces acoustic grounding on both the generation and evaluation sides. During generation, CAG employs a dual-stream suppression decoding strategy that adaptively attenuates the dominance of text priors when acoustic influence weakens. During evaluation, we devise a confidence metric to quantify the reliability of judge models by examining whether their outputs change correspondingly with semantic perturbations in audio signals. These metric scores are then converted into weights on the leaderboard, down-weighting judges that lack authentic audio perception. Experiments demonstrate that reliable long-audio evaluation requires both the generation and evaluation sides to be grounded in acoustic signals. The CAG loop effectively mitigates language prior reliance during generation, identifies judge models with insufficient acoustic grounding, and improves ranking stability under unreliable evaluation conditions. Furthermore, it provides a general framework for constructing long-form audio benchmarks that reflect genuine audio capabilities.
 
-<p align=right>(<a href=#updated-on-20261225>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261226>back to top</a>)</p>
 
 ## Neural Rendering & Physics Simulation
 
@@ -15374,7 +15374,7 @@
 - 2026-12-24, **Controllable Biophysical Human Faces**, Minghao Liu et.al., Paper: [@2612.40133](http://arxiv.org/abs/2612.40133)
 > **Abstract:** We present a novel generative model that synthesizes photorealistic, biophysically plausible faces by capturing the intricate relationships between facial geometry and biophysical attributes. Our approach models facial appearance in a biophysically grounded manner, allowing for the editing of both high-level attributes such as age and gender, as well as low-level biophysical properties such as melanin level and blood content. This enables continuous modeling of physical skin properties that correlate changes in skin properties with shape changes. We showcase the capabilities of our framework beyond its role as a generative model through two practical applications: editing the texture maps of 3D faces that have already been captured, and serving as a strong prior for face reconstruction when combined with differentiable rendering. Our model allows for the creation of physically-based relightable, editable faces with consistent topology and uv layout that can be integrated into traditional computer graphics pipelines.
 
-<p align=right>(<a href=#updated-on-20261225>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261226>back to top</a>)</p>
 
 ## Motion Authoring, Editing & Retargeting
 
@@ -15415,7 +15415,7 @@
 - 2026-12-23, **PhysFauna: World-Grounded 3D Quadruped Motion Across Species**, Yuhan Wu et.al., Paper: [@2612.39975](http://arxiv.org/abs/2612.39975)
 > **Abstract:** Wildlife footage offers diverse examples of natural quadruped movement that can serve as reference for character animation. However, recovering 3D quadruped motion in a gravity-aligned world frame from monocular video remains challenging and underconstrained. Unlike human motion capture, limited public 3D quadruped mocap exists mostly for dogs and horses. In our experiments, a model trained on these datasets alone struggles to reconstruct some poses in the wild. We introduce PhysFauna, a two-phase framework for recovering world-space 3D quadruped motion from monocular video. In the first phase, an offline optimizer estimates camera motion and bone lengths per clip, solves for rigid-body balance and contacts, and refines limb poses with inverse kinematics. A shared skeleton and simplified dynamics model yield 20,906 quality-scored trajectories across 23 species. In the second phase, we combine these trajectories with motion capture to train a Temporal Transformer, weighting supervision by reconstruction quality and augmenting camera estimates with noise. Without species labels, the network estimates bone lengths separately for each clip and holds them fixed across frames. On 584 paired wildlife clips we characterize paw motion without assuming known contacts. On moving-camera renders of one held-out horse, our sequence model recovers relative foot configuration more accurately than the single-image methods AniMer and 3D-Fauna and reduces pose error relative to the kinematic stage of PhysPony. We demonstrate two uses of the reconstructed motions in character animation: retargeting them to skinned meshes and using them as tracking targets for physics-based control. Project page: https://yuhan-wu.xyz/PhysFauna/.
 
-<p align=right>(<a href=#updated-on-20261225>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261226>back to top</a>)</p>
 
 [contributors-shield]: https://img.shields.io/github/contributors/AlanSynn/arxiv-digest.svg?style=for-the-badge
 [contributors-url]: https://github.com/AlanSynn/arxiv-digest/graphs/contributors
