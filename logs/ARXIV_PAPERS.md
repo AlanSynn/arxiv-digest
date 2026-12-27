@@ -3,10 +3,10 @@
 [![Stargazers][stars-shield]][stars-url]
 [![Issues][issues-shield]][issues-url]
 
-## 📚 Updated on 2026.12.26
+## 📚 Updated on 2026.12.27
 
 <details open>
-<summary>📑 Table of Contents — 2026-12-26</summary>
+<summary>📑 Table of Contents — 2026-12-27</summary>
 
 **By category**
 - [Motion Authoring, Editing & Retargeting](#motion-authoring-editing--retargeting) (1)
@@ -14,7 +14,7 @@
 - [Vision-Language & Action Models (VLA/VLM)](#vision-language--action-models-vlavlm) (33)
 - [World Models & Generative Video](#world-models--generative-video) (40)
 - [Computational Design, Mechanism & Fabrication](#computational-design-mechanism--fabrication) (5)
-- [Sketch-based & Creative HCI Tools](#sketch-based--creative-hci-tools) (6)
+- [Sketch-based & Creative HCI Tools](#sketch-based--creative-hci-tools) (5)
 - [3D Understanding: Reconstruction & Generation](#3d-understanding-reconstruction--generation) (33)
 - [Embodied AI & Robot Learning](#embodied-ai--robot-learning) (31)
 - [Neural Rendering & Physics Simulation](#neural-rendering--physics-simulation) (19)
@@ -356,7 +356,7 @@
 |**2026-12-23**|**PhysFauna: World-Grounded 3D Quadruped Motion Across Species**|Yuhan Wu et.al.|[@2612.39975](http://arxiv.org/abs/2612.39975)|null|
 |**2026-12-23**|**DynaPreserve: Temporally Aligned Dynamic Preservation for Text-Guided Multi-Human Motion Editing**|Yebin Yang et.al.|[@2612.39810](http://arxiv.org/abs/2612.39810)|null|
 
-<p align=right>(<a href=#updated-on-20261226>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261227>back to top</a>)</p>
 
 ## Computational Design, Mechanism & Fabrication
 
@@ -411,7 +411,7 @@
 |**2026-12-24**|**Designing Interfaces for GenAI in Education: A Systematic Survey of Interactive Systems in HCI and AIED Research**|Sizhe Cheng et.al.|[@2612.40831](http://arxiv.org/abs/2612.40831)|null|
 |**2026-12-24**|**Accelerating the Loop-Constrained Articulated Body Algorithm with Local Constraint Embedding**|Ajay Suresha Sathya et.al.|[@2612.40245](http://arxiv.org/abs/2612.40245)|null|
 
-<p align=right>(<a href=#updated-on-20261226>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261227>back to top</a>)</p>
 
 ## Sketch-based & Creative HCI Tools
 
@@ -498,7 +498,7 @@
 |**2026-12-23**|**From Another Me to Someone Else's Companion: How Youth Author Relationships Through AI Characters**|Sieun Kim et.al.|[@2612.38879](http://arxiv.org/abs/2612.38879)|null|
 |**2026-12-22**|**Making Co-Creativity Observable: Mapping Claims to Evidence in Evaluations of Generative AI Creativity Support Tools at CHI**|Daijin Yang et.al.|[@2612.38000](http://arxiv.org/abs/2612.38000)|null|
 
-<p align=right>(<a href=#updated-on-20261226>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261227>back to top</a>)</p>
 
 ## Vision-Language & Action Models (VLA/VLM)
 
@@ -3637,7 +3637,7 @@
 |**2026-12-24**|**PlanePruner: Plane-Guided Visual Token Compression for 3D Spatial Reasoning**|Yu Zhou et.al.|[@2612.40503](http://arxiv.org/abs/2612.40503)|null|
 |**2026-12-24**|**Measure, Then Decide: Small Vision-Language Models for Reading Charts**|Rishabh Upadhyay et.al.|[@2612.40490](http://arxiv.org/abs/2612.40490)|null|
 
-<p align=right>(<a href=#updated-on-20261226>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261227>back to top</a>)</p>
 
 ## World Models & Generative Video
 
@@ -5659,7 +5659,7 @@
 |**2026-12-24**|**UniTWM: Unified Target-Centric World Modeling for Embodied Visual Tracking**|Jianan Zhang et.al.|[@2612.40159](http://arxiv.org/abs/2612.40159)|null|
 |**2026-12-24**|**MemAnchor: Memory-Anchored Denoising for Video World Models**|Yunyi Chen et.al.|[@2612.40151](http://arxiv.org/abs/2612.40151)|null|
 
-<p align=right>(<a href=#updated-on-20261226>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261227>back to top</a>)</p>
 
 ## 3D Understanding: Reconstruction & Generation
 
@@ -6762,7 +6762,7 @@
 |**2026-12-23**|**SpecGS: Frequency-Spatial Support Coupled Gaussian Splatting for Memory-Efficient Large-Scale Scene Reconstruction**|Changbai Li et.al.|[@2612.39900](http://arxiv.org/abs/2612.39900)|null|
 |**2026-12-23**|**From Parts to Sim: Bottom-Up Autoregressive Generation of Sim-Ready 3D Assets**|Xinyu Lian et.al.|[@2612.39800](http://arxiv.org/abs/2612.39800)|null|
 
-<p align=right>(<a href=#updated-on-20261226>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261227>back to top</a>)</p>
 
 ## Embodied AI & Robot Learning
 
@@ -7519,7 +7519,7 @@
 |**2026-12-23**|**Virtual Hand: Test-Time Grasp Canonicalization for Sim-Trained VLAs in Precision Insertion**|Kai Pei et.al.|[@2612.40013](http://arxiv.org/abs/2612.40013)|null|
 |**2026-12-23**|**From Parts to Sim: Bottom-Up Autoregressive Generation of Sim-Ready 3D Assets**|Xinyu Lian et.al.|[@2612.39800](http://arxiv.org/abs/2612.39800)|null|
 
-<p align=right>(<a href=#updated-on-20261226>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261227>back to top</a>)</p>
 
 ## Narrative & Long-form Audio
 
@@ -7580,7 +7580,7 @@
 |**2026-12-10**|**AudioMixdown: Specialize with Multi-Reward RL, Then Distill into One Video-to-Audio Generative Model**|Sichen Zhu et.al.|[@2612.16135](http://arxiv.org/abs/2612.16135)|null|
 |**2026-12-17**|**Are the Judges Really Listening? Causal Acoustic Grounding for Reliable Long-Audio Evaluation**|Zekai Sun et.al.|[@2612.28509](http://arxiv.org/abs/2612.28509)|null|
 
-<p align=right>(<a href=#updated-on-20261226>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261227>back to top</a>)</p>
 
 ## Neural Rendering & Physics Simulation
 
@@ -7740,7 +7740,7 @@
 |**2026-12-23**|**4DCVS: Feed-Forward 4D Reconstruction of High-Speed Scenes via Complementary Vision Sensors**|Xuezhen Wang et.al.|[@2612.38305](http://arxiv.org/abs/2612.38305)|null|
 |**2026-12-24**|**Controllable Biophysical Human Faces**|Minghao Liu et.al.|[@2612.40133](http://arxiv.org/abs/2612.40133)|null|
 
-<p align=right>(<a href=#updated-on-20261226>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261227>back to top</a>)</p>
 
 ## Motion Authoring, Editing & Retargeting
 
@@ -7765,7 +7765,7 @@
 |**2026-12-17**|**IMA-XR: A Modular Architecture for Lifelong-Learning Motion Agents in XR**|Bertram Taetz et.al.|[@2612.28180](http://arxiv.org/abs/2612.28180)|null|
 |**2026-12-23**|**PhysFauna: World-Grounded 3D Quadruped Motion Across Species**|Yuhan Wu et.al.|[@2612.39975](http://arxiv.org/abs/2612.39975)|null|
 
-<p align=right>(<a href=#updated-on-20261226>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261227>back to top</a>)</p>
 
 [contributors-shield]: https://img.shields.io/github/contributors/AlanSynn/arxiv-digest.svg?style=for-the-badge
 [contributors-url]: https://github.com/AlanSynn/arxiv-digest/graphs/contributors

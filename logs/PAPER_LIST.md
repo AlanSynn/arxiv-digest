@@ -198,4 +198,3 @@
 | 2026-12-14 | **CelVec: Generating Vector Illustrations with Coupled Strokes and Regions** | Neural Rendering & Physics Simulation | 0.50 | differentiable rendering | [@2612.21794](http://arxiv.org/abs/2612.21794) | null |
 | 2026-12-14 | **ShinySDF: Neural Surface Rendering for Anisotropic Reflectance** | Neural Rendering & Physics Simulation | 0.33 | neural rendering | [@2612.22592](http://arxiv.org/abs/2612.22592) | null |
 | 2026-12-13 | **VoxWeave: Watertight Mesh Reconstruction via Differentiable Parametric Surfaces** | Computational Design, Mechanism & Fabrication | 0.25 | 3D printing | [@2612.20533](http://arxiv.org/abs/2612.20533) | null |
-| 2026-12-12 | **Plotscape: An Authoring Environment for Forming and Maintaining Logic in Branching Narratives** | Sketch-based & Creative HCI Tools | 0.67 | authoring | [@2612.20069](http://arxiv.org/abs/2612.20069) | null |
