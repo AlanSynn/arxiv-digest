@@ -3,21 +3,20 @@
 [![Stargazers][stars-shield]][stars-url]
 [![Issues][issues-shield]][issues-url]
 
-## 📚 Updated on 2026.12.27
+## 📚 Updated on 2026.12.29
 
 <details open>
-<summary>📑 Table of Contents — 2026-12-27</summary>
+<summary>📑 Table of Contents — 2026-12-29</summary>
 
 **By category**
 - [Motion Authoring, Editing & Retargeting](#motion-authoring-editing--retargeting) (1)
 - [Character Motion Synthesis & Animation](#character-motion-synthesis--animation) (34)
 - [Vision-Language & Action Models (VLA/VLM)](#vision-language--action-models-vlavlm) (33)
 - [World Models & Generative Video](#world-models--generative-video) (40)
-- [Computational Design, Mechanism & Fabrication](#computational-design-mechanism--fabrication) (5)
+- [Computational Design, Mechanism & Fabrication](#computational-design-mechanism--fabrication) (4)
 - [Sketch-based & Creative HCI Tools](#sketch-based--creative-hci-tools) (5)
-- [3D Understanding: Reconstruction & Generation](#3d-understanding-reconstruction--generation) (33)
 - [Embodied AI & Robot Learning](#embodied-ai--robot-learning) (31)
-- [Neural Rendering & Physics Simulation](#neural-rendering--physics-simulation) (19)
+- [Neural Rendering & Physics Simulation](#neural-rendering--physics-simulation) (16)
 - [Narrative & Long-form Audio](#narrative--long-form-audio) (1)
 
 </details>
@@ -30,7 +29,7 @@
 |---|---|---|---|---|
 |**2026-12-23**|**PhysFauna: World-Grounded 3D Quadruped Motion Across Species**|Yuhan Wu et.al.|[@2612.39975](http://arxiv.org/abs/2612.39975)|null|
 
-<p align=right>(<a href=#updated-on-20261227>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261229>back to top</a>)</p>
 
 ## Character Motion Synthesis & Animation
 
@@ -71,7 +70,7 @@
 |**2026-12-15**|**Beyond Plausible Motion: Interaction-Feedback Optimization for Scene-Aware Human Motion Generation**|Haohan Zhang et.al.|[@2612.23561](http://arxiv.org/abs/2612.23561)|null|
 |**2026-12-14**|**CHASER: Consistent Human-Anchored Metric Reconstruction of People, Scene and Camera with Motion Priors**|Zhiyin Qian et.al.|[@2612.23448](http://arxiv.org/abs/2612.23448)|null|
 
-<p align=right>(<a href=#updated-on-20261227>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261229>back to top</a>)</p>
 
 ## Vision-Language & Action Models (VLA/VLM)
 
@@ -111,7 +110,7 @@
 |**2026-12-24**|**PlanePruner: Plane-Guided Visual Token Compression for 3D Spatial Reasoning**|Yu Zhou et.al.|[@2612.40503](http://arxiv.org/abs/2612.40503)|null|
 |**2026-12-24**|**Measure, Then Decide: Small Vision-Language Models for Reading Charts**|Rishabh Upadhyay et.al.|[@2612.40490](http://arxiv.org/abs/2612.40490)|null|
 
-<p align=right>(<a href=#updated-on-20261227>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261229>back to top</a>)</p>
 
 ## World Models & Generative Video
 
@@ -158,7 +157,7 @@
 |**2026-12-23**|**PhyMem: Retrieved Predictive Memories for Physically Plausible Video Generation**|Tianyi Li et.al.|[@2612.38532](http://arxiv.org/abs/2612.38532)|null|
 |**2026-12-23**|**MemReVeil: Agentic Predictive Multimodal Memory with Recursive Self-Improvement for Out-of-Sight Video Generation**|Pin-Yen Chiu et.al.|[@2612.38307](http://arxiv.org/abs/2612.38307)|null|
 
-<p align=right>(<a href=#updated-on-20261227>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261229>back to top</a>)</p>
 
 ## Computational Design, Mechanism & Fabrication
 
@@ -170,7 +169,7 @@
 |**2026-12-16**|**PromptMorph: LLM-Driven Workflow for Text-to-3D Parametric Modeling in Architecture**|Stella Salta et.al.|[@2612.27304](http://arxiv.org/abs/2612.27304)|null|
 |**2026-12-13**|**VoxWeave: Watertight Mesh Reconstruction via Differentiable Parametric Surfaces**|Dongdong Bai et.al.|[@2612.20533](http://arxiv.org/abs/2612.20533)|null|
 
-<p align=right>(<a href=#updated-on-20261227>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261229>back to top</a>)</p>
 
 ## Sketch-based & Creative HCI Tools
 
@@ -184,7 +183,7 @@
 |**2026-12-12**|**Plotscape: An Authoring Environment for Forming and Maintaining Logic in Branching Narratives**|Zhenglei Liu et.al.|[@2612.20069](http://arxiv.org/abs/2612.20069)|null|
 |**2026-12-11**|**"I Know My Method, but Not How to Show It": Human-AI Collaborative Progressive Intent Specification for Methodology Figure Authoring**|Hayley Y. W. Gu et.al.|[@2612.18193](http://arxiv.org/abs/2612.18193)|null|
 
-<p align=right>(<a href=#updated-on-20261227>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261229>back to top</a>)</p>
 
 ## 3D Understanding: Reconstruction & Generation
 
@@ -224,7 +223,7 @@
 |**2026-12-22**|**VGGT-Confluence: Frame Sinks as Bridges for Consistent Long-Sequence 3D Reconstruction**|Heyue Qian et.al.|[@2612.36944](http://arxiv.org/abs/2612.36944)|null|
 |**2026-12-22**|**Navigate on the Fly: Efficient Graph-Based Visual Navigation in Complex Scenes from Monocular Video Without a Map**|Mihai Pîrvu et.al.|[@2612.36778](http://arxiv.org/abs/2612.36778)|null|
 
-<p align=right>(<a href=#updated-on-20261227>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261229>back to top</a>)</p>
 
 ## Embodied AI & Robot Learning
 
@@ -262,7 +261,7 @@
 |**2026-12-19**|**EvoDex: Unlocking Complex Dexterous Manipulation with Self-Evolving Agents**|Jiadong Pan et.al.|[@2612.32395](http://arxiv.org/abs/2612.32395)|null|
 |**2026-12-19**|**Embodied Visuo-Tactile Intelligence in Robotics: From Predictive Perception and Active Learning to Robust Grasping and Manipulation**|Mohsen Kaboli et.al.|[@2612.32233](http://arxiv.org/abs/2612.32233)|null|
 
-<p align=right>(<a href=#updated-on-20261227>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261229>back to top</a>)</p>
 
 ## Neural Rendering & Physics Simulation
 
@@ -290,7 +289,7 @@
 |**2026-12-11**|**Photometric Stereo Prior Boosted Sparse Multi-View Stereo**|Jilong Zhang et.al.|[@2612.18683](http://arxiv.org/abs/2612.18683)|null|
 |**2026-12-11**|**DF$^3$-3DGS: Learning from Cross-View Inconsistency for Distractor-free Feed-forward 3D Gaussian Splatting**|Wenjie Mu et.al.|[@2612.32404](http://arxiv.org/abs/2612.32404)|null|
 
-<p align=right>(<a href=#updated-on-20261227>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261229>back to top</a>)</p>
 
 ## Narrative & Long-form Audio
 
@@ -298,7 +297,7 @@
 |---|---|---|---|---|
 |**2026-12-17**|**Are the Judges Really Listening? Causal Acoustic Grounding for Reliable Long-Audio Evaluation**|Zekai Sun et.al.|[@2612.28509](http://arxiv.org/abs/2612.28509)|null|
 
-<p align=right>(<a href=#updated-on-20261227>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261229>back to top</a>)</p>
 
 [contributors-shield]: https://img.shields.io/github/contributors/AlanSynn/arxiv-digest.svg?style=for-the-badge
 [contributors-url]: https://github.com/AlanSynn/arxiv-digest/graphs/contributors
